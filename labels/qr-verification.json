@@ -1,0 +1,160 @@
+{
+  "decoder": "OpenCV 4.13.0",
+  "pdf": "175d6753aef3733e52150af35ee4423b1cb3e06260ec79663a090b769699cbd8",
+  "pages": [
+    {
+      "page": 1,
+      "code": "01",
+      "path": "https://nuro-realm.github.io/#/spike/pyar",
+      "sha256": "1331d76069e1fd425b735f8c018e876c32152f7b8158a05ae5d9b8b393ae01ec",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 2,
+      "code": "02",
+      "path": "https://nuro-realm.github.io/#/spike/inner-beauty",
+      "sha256": "41b4aff8119506978b7990f95031019b8bd355742369e9fae9adf79476346c63",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 3,
+      "code": "03",
+      "path": "https://nuro-realm.github.io/#/spike/free-the-mind",
+      "sha256": "9b5eb15d8a4bfbf3c5d9e28e56929a20374dd979a557d34ddb42f26e36ece45a",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 4,
+      "code": "04",
+      "path": "https://nuro-realm.github.io/#/spike/the-shield",
+      "sha256": "df8bea18338ec3a25aa2c46acd89e891cf43f09fc3ad051d2dda435691e8d56b",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 5,
+      "code": "06",
+      "path": "https://nuro-realm.github.io/#/spike/the-golden-spiral",
+      "sha256": "2f7f0d8d52588eb0fa893bc40bfb0f256918dc045f453811f05134c8c942d494",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 6,
+      "code": "10",
+      "path": "https://nuro-realm.github.io/#/spike/trash-or-treasure",
+      "sha256": "420cb4c9bb96e999b2fe397c9268bdcdec44941bae7c805b6458b5d6a7dcab20",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 7,
+      "code": "11",
+      "path": "https://nuro-realm.github.io/#/spike/the-three-ring-circus",
+      "sha256": "48822e9012470c8412337512591933ef36208bcefbcf2a4cecaf6f719de251e1",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 8,
+      "code": "12",
+      "path": "https://nuro-realm.github.io/#/spike/illusions",
+      "sha256": "54b24ded549b648fef61fd8c97a14328694bd006349f880abc3a929a3c243441",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 9,
+      "code": "14",
+      "path": "https://nuro-realm.github.io/#/spike/the-purple-portal",
+      "sha256": "a0d8891218a0b352cd4d0ec405457467dbf78b8d5099bff0656b2e511964b1d1",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 10,
+      "code": "15",
+      "path": "https://nuro-realm.github.io/#/spike/the-symbiotic-mind",
+      "sha256": "509722a14b5bae6df32ac96c8adcdb6b073d2782ed0128213785c677446f177f",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    },
+    {
+      "page": 11,
+      "code": "S17",
+      "path": "https://nuro-realm.github.io/#/spike/the-revisitation",
+      "sha256": "49d0faabc666c8c958e5c87535b2e8974f12cd20a70ac3f3fc1421d193acb617",
+      "decoded": [
+        "full",
+        "turned",
+        "inverted",
+        "left",
+        "soft"
+      ],
+      "blank_rejected": true
+    }
+  ]
+}

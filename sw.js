@@ -1,6 +1,6 @@
 'use strict';
 const prefix='nuro-spikes:'+self.registration.scope+':';
-const cacheName=prefix+'8201c989aea5c8ab437a';
+const cacheName=prefix+'867fa62c7f5cba551085';
 const files=["./pyar.webp", "./inner-beauty.webp", "./free-the-mind.webp", "./the-shield.webp", "./the-golden-spiral.webp", "./trash-or-treasure.webp", "./the-three-ring-circus.webp", "./illusions.webp", "./the-purple-portal.webp", "./the-symbiotic-mind.webp", "./the-revisitation.webp", "./nuro.webp", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./manifest.webmanifest", "./index.html"];
 const urls=new Set(files.map(path=>new URL(path,self.registration.scope).href));
 self.addEventListener('install',event=>{
