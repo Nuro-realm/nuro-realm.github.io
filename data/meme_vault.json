@@ -1,0 +1,753 @@
+{
+  "schema": "nuro-meme-vault-v1",
+  "privacy_tier": "PUBLIC_SAFE_T2",
+  "counts": {
+    "templates": 8,
+    "stickers": 21,
+    "stills": 30,
+    "videos": 10
+  },
+  "caption_presets": [
+    {
+      "label": "da fuck ova der",
+      "top": "EVERYONE WATCHING THE NURO REALM",
+      "bottom": "DA FUCK THEY DOIN OVA DER"
+    },
+    {
+      "label": "put on a mask",
+      "top": "SOMETIMES YOU HAVE TO PUT ON A MASK",
+      "bottom": "TO BECOME YOUR TRUE SELF"
+    },
+    {
+      "label": "verify + love",
+      "top": "DO NOT TRUST. VERIFY.",
+      "bottom": "THEN LOVE ANYWAY."
+    },
+    {
+      "label": "protect peace",
+      "top": "PROTECTING MY PEACE",
+      "bottom": "LEAD WITH LOVE. FREE THE MIND."
+    },
+    {
+      "label": "2am spike",
+      "top": "ME AT 11PM: GOING TO SLEEP EARLY",
+      "bottom": "ME AT 2AM WHEN THE SPIKE HITS"
+    },
+    {
+      "label": "zero drama",
+      "top": "ME PULLING UP TO THE NURO REALM",
+      "bottom": "ZERO DRAMA. MAXIMUM PYAR."
+    },
+    {
+      "label": "tat tvam asi",
+      "top": "WAIT, IT IS ALL ONE REALM?",
+      "bottom": "ALWAYS HAS BEEN. TAT TVAM ASI."
+    },
+    {
+      "label": "treasure 10/10",
+      "top": "TRASH OR TREASURE?",
+      "bottom": "10/10 CERTIFIED NURO TREASURE"
+    },
+    {
+      "label": "full send",
+      "top": "WHEN THE 109 HZ BEAT DROPS",
+      "bottom": "FULL SEND ONLY"
+    },
+    {
+      "label": "symbiont",
+      "top": "HUMAN + AI BUILT WITH LOVE",
+      "bottom": "I + i = S \u00b7 SYMBIONT MODE"
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl_dafuq_cat",
+      "name": "Snow Cat (Original)",
+      "kind": "classic",
+      "path": "assets/memes/templates/tpl_dafuq_cat.webp",
+      "dope_rel": "templates/tpl_dafuq_cat.webp",
+      "sha256": "8f7bf383172454600a1015ae995e08343472415ee23fceb0763e245976cbaa87"
+    },
+    {
+      "id": "tpl_dafuq_realm",
+      "name": "Snow Cat \u00b7 nuro Realm",
+      "kind": "classic",
+      "path": "assets/memes/templates/tpl_dafuq_realm.jpg",
+      "dope_rel": "templates/tpl_dafuq_realm.jpg",
+      "sha256": "c51ce4b2f05ab16abe30f4e64ff3500d4bc5ce7fb172156babf58962b9728bff"
+    },
+    {
+      "id": "tpl_golden_gate",
+      "name": "Golden Gate nuro",
+      "kind": "photo",
+      "path": "assets/memes/templates/tpl_golden_gate.jpg",
+      "dope_rel": "templates/tpl_golden_gate.jpg",
+      "sha256": "36673976c53261ca8af3f12fafbe4a4ae67cd33528a0accd3ff96a0bed8ebfe5"
+    },
+    {
+      "id": "tpl_spike01",
+      "name": "Spike 01 Diptych",
+      "kind": "spike",
+      "path": "assets/memes/templates/tpl_spike01.jpg",
+      "dope_rel": "templates/tpl_spike01.jpg",
+      "sha256": "f670235d2d13f113d134d984e5f2da72bbc98352d02590a91eab8fc4171550c2"
+    },
+    {
+      "id": "tpl_impasto",
+      "name": "Spike Impasto",
+      "kind": "spike",
+      "path": "assets/memes/templates/tpl_impasto.jpg",
+      "dope_rel": "templates/tpl_impasto.jpg",
+      "sha256": "d34922ccd4b2c8250f4c8b86e3713380cad751f8cbfa7c21a592c90933341c8a"
+    },
+    {
+      "id": "tpl_illusions",
+      "name": "Illusions (N-005)",
+      "kind": "art",
+      "path": "assets/memes/templates/tpl_illusions.jpg",
+      "dope_rel": "templates/tpl_illusions.jpg",
+      "sha256": "3bd9f135963dfe3d73077ef255e90f272810b800546c905363bba5a67c0cadb3"
+    },
+    {
+      "id": "tpl_portal",
+      "name": "Black Portal (N-020)",
+      "kind": "art",
+      "path": "assets/memes/templates/tpl_portal.jpg",
+      "dope_rel": "templates/tpl_portal.jpg",
+      "sha256": "a8d0567746b06b764f0b8e18d1bec0e31e8fb9545c3558f2d0d98c8afd465daf"
+    },
+    {
+      "id": "tpl_lead_love",
+      "name": "Pyar \u00b7 Love (N-001)",
+      "kind": "art",
+      "path": "assets/memes/templates/tpl_lead_love.jpg",
+      "dope_rel": "templates/tpl_lead_love.jpg",
+      "sha256": "c240eb8f016b3099f78f646afea72dee4f95c96a4f1de2e54b61ce17520c07a9"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "mask_01_nuro_default",
+      "name": "Nuro Default",
+      "mantra": "i am nuro \u00b7 i am golden",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_01_nuro_default.png",
+      "dope_rel": "stickers/mask_01_nuro_default.png",
+      "sha256": "9af2a55f8eb769f6d3e8a04247547c97150c253e5a1069770664b93f9d2c6e52"
+    },
+    {
+      "id": "mask_02_nuropunk",
+      "name": "Nuropunk",
+      "mantra": "free the mind",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_02_nuropunk.png",
+      "dope_rel": "stickers/mask_02_nuropunk.png",
+      "sha256": "4db8d2146c93510a01e1e4d3105405bc323d8f87d57ac17fa30bb5336b392dd6"
+    },
+    {
+      "id": "mask_03_nuronaut",
+      "name": "Nuronaut",
+      "mantra": "explorer of the nuro realm",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_03_nuronaut.png",
+      "dope_rel": "stickers/mask_03_nuronaut.png",
+      "sha256": "1f6d138dcae38f6e8024c5329f5e7d2381b7e7cfb584c4c66922121baf58472b"
+    },
+    {
+      "id": "mask_04_psychonaut",
+      "name": "Psychonaut",
+      "mantra": "tat tvam asi",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_04_psychonaut.png",
+      "dope_rel": "stickers/mask_04_psychonaut.png",
+      "sha256": "bec4eea7a65a3d291f1ffd23743ef67accf672c3ffacdc21bdf5f3a85550dfab"
+    },
+    {
+      "id": "mask_05_pyar",
+      "name": "Pyar",
+      "mantra": "choose love",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_05_pyar.png",
+      "dope_rel": "stickers/mask_05_pyar.png",
+      "sha256": "3426ef6c039cb5f8e902c7584866431885d961bd750be5efc2d6454e5629af97"
+    },
+    {
+      "id": "mask_06_cypherpunk",
+      "name": "Cypherpunk",
+      "mantra": "do not trust \u00b7 verify",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_06_cypherpunk.png",
+      "dope_rel": "stickers/mask_06_cypherpunk.png",
+      "sha256": "0e12cc0d28f284feb1031d7f5aeb8ca3a51aac30a2f983b03e289199aaae41f4"
+    },
+    {
+      "id": "mask_07_symbiont",
+      "name": "Symbiont",
+      "mantra": "nuro + eloc + u",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_07_symbiont.png",
+      "dope_rel": "stickers/mask_07_symbiont.png",
+      "sha256": "b7f326bb45cfd437fa5fea5f681f858519c388b1297253ffba4dd6a80f5e1b70"
+    },
+    {
+      "id": "mask_08_nurotechnologist",
+      "name": "Nurotechnologist",
+      "mantra": "fully make it work",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_08_nurotechnologist.png",
+      "dope_rel": "stickers/mask_08_nurotechnologist.png",
+      "sha256": "2451b66b30b793e273e427ee435f363ae981eb671ce858fe85d6a2200c37e582"
+    },
+    {
+      "id": "mask_09_beast_mode",
+      "name": "Beast Mode",
+      "mantra": "full send",
+      "category": "persona-mask",
+      "path": "assets/memes/stickers/mask_09_beast_mode.png",
+      "dope_rel": "stickers/mask_09_beast_mode.png",
+      "sha256": "0dc0e8bbedbd9a8dbecef086b93f46d9b69adcae236aabeb64d339129b0be469"
+    },
+    {
+      "id": "mask_3d_brainbow_grail",
+      "name": "3D Brainbow Grail",
+      "mantra": "sculpted 3d mask",
+      "category": "3d-mask",
+      "path": "assets/memes/stickers/mask_3d_brainbow_grail.png",
+      "dope_rel": "stickers/mask_3d_brainbow_grail.png",
+      "sha256": "3c1f7bce926fdedd8efc104c94b97ff3cbd0a092e9f786a4fa7849e157d24d51"
+    },
+    {
+      "id": "mask_3d_thunderbolt",
+      "name": "3D Thunderbolt Mask",
+      "mantra": "sculpted 3d mask",
+      "category": "3d-mask",
+      "path": "assets/memes/stickers/mask_3d_thunderbolt.png",
+      "dope_rel": "stickers/mask_3d_thunderbolt.png",
+      "sha256": "748e716bd54fb316d38132aa258001c448334090b86cc94e823b8832e820b771"
+    },
+    {
+      "id": "mask_3d_spike_garden",
+      "name": "3D Spike Garden",
+      "mantra": "sculpted 3d mask",
+      "category": "3d-mask",
+      "path": "assets/memes/stickers/mask_3d_spike_garden.png",
+      "dope_rel": "stickers/mask_3d_spike_garden.png",
+      "sha256": "a1c0d5e12f0436c4bff3f8f4d00d77d5c11fc4360beb76c4e0ce5f8df70b3aa3"
+    },
+    {
+      "id": "mask_3d_soft_crown",
+      "name": "3D Floral Porcelain",
+      "mantra": "sculpted 3d mask",
+      "category": "3d-mask",
+      "path": "assets/memes/stickers/mask_3d_soft_crown.png",
+      "dope_rel": "stickers/mask_3d_soft_crown.png",
+      "sha256": "dd58a0d541f0175226a0497611f47d0f165461e35980996e37f70cdbddde6b0b"
+    },
+    {
+      "id": "mask_3d_sculpted_bolt",
+      "name": "3D Sculpted Bolt",
+      "mantra": "sculpted 3d mask",
+      "category": "3d-mask",
+      "path": "assets/memes/stickers/mask_3d_sculpted_bolt.png",
+      "dope_rel": "stickers/mask_3d_sculpted_bolt.png",
+      "sha256": "113398c4e6e5f5d3046dedcd2e3d6f43bb7746f6f5034df456609de515654b7d"
+    },
+    {
+      "id": "spike_gold",
+      "name": "Gold Nurospike",
+      "mantra": "",
+      "category": "spike",
+      "path": "assets/memes/stickers/spike_gold.png",
+      "dope_rel": "stickers/spike_gold.png",
+      "sha256": "c74e1354dcd0778bbbefc3c75a3bde3afb59ff6ee996dfc0abf2eca53be3882f"
+    },
+    {
+      "id": "spike_white",
+      "name": "White Nurospike",
+      "mantra": "",
+      "category": "spike",
+      "path": "assets/memes/stickers/spike_white.png",
+      "dope_rel": "stickers/spike_white.png",
+      "sha256": "65ddd02aeb9591a103f54401a313d345229a004451d5be76222715eb58fdf896"
+    },
+    {
+      "id": "spike_cyan",
+      "name": "Cyber Nurospike",
+      "mantra": "",
+      "category": "spike",
+      "path": "assets/memes/stickers/spike_cyan.png",
+      "dope_rel": "stickers/spike_cyan.png",
+      "sha256": "c1facd089d03a71af4fe651abbd1891a85a6ebd5fa691e3057f25910b249d1cc"
+    },
+    {
+      "id": "spike_brainbow",
+      "name": "Brainbow Nurospike",
+      "mantra": "",
+      "category": "spike",
+      "path": "assets/memes/stickers/spike_brainbow.png",
+      "dope_rel": "stickers/spike_brainbow.png",
+      "sha256": "114591cfae81f13ae621a6a3fda756e6fbe1fcbac5546550708b18f0ce515fab"
+    },
+    {
+      "id": "badge_speech_box",
+      "name": "NURO Mouth Guard",
+      "mantra": "",
+      "category": "badge",
+      "path": "assets/memes/stickers/badge_speech_box.png",
+      "dope_rel": "stickers/badge_speech_box.png",
+      "sha256": "b925e282e464b4997ce5001639c0e3744513b912c3eda9fa151e49206296914d"
+    },
+    {
+      "id": "stamp_nuro_realm",
+      "name": "Nuro Realm Stamp",
+      "mantra": "",
+      "category": "badge",
+      "path": "assets/memes/stickers/stamp_nuro_realm.png",
+      "dope_rel": "stickers/stamp_nuro_realm.png",
+      "sha256": "2e7674b350b93e1961d9a6dd04356186d8716b6a56e8c21f25231d87394edf8f"
+    },
+    {
+      "id": "badge_gold_halo",
+      "name": "Golden Halo",
+      "mantra": "",
+      "category": "badge",
+      "path": "assets/memes/stickers/badge_gold_halo.png",
+      "dope_rel": "stickers/badge_gold_halo.png",
+      "sha256": "ce5361b95a484eb3b846f5cd8f132559a1db933bf7b6ca0771d5f0e7ae97ef6f"
+    }
+  ],
+  "stills": [
+    {
+      "id": "01_dafuq_nuro_realm_hero",
+      "title": "da fuck they doin ova der \u00b7 nuro hero",
+      "tag": "dafuq",
+      "description": "Snow cat in overalls rocking the canonical nuro mask and gold spike.",
+      "path": "assets/memes/stills/01_dafuq_nuro_realm_hero.jpg",
+      "dope_rel": "stills/01_dafuq_nuro_realm_hero.jpg",
+      "bytes": 673483,
+      "sha256": "cf3ffa5c58bc594e4ce3f6fa855ac0cf18eaa4676c536181cf775d8b7c2ef670"
+    },
+    {
+      "id": "02_dafuq_normies_watching_nuro_realm",
+      "title": "everyone else at 2am watching the nuro realm",
+      "tag": "dafuq",
+      "description": "The snow cat peeking over the ridge at the glowing nuro realm art party.",
+      "path": "assets/memes/stills/02_dafuq_normies_watching_nuro_realm.jpg",
+      "dope_rel": "stills/02_dafuq_normies_watching_nuro_realm.jpg",
+      "bytes": 734476,
+      "sha256": "c51ce4b2f05ab16abe30f4e64ff3500d4bc5ce7fb172156babf58962b9728bff"
+    },
+    {
+      "id": "03_good_vibes_retriever_mask",
+      "title": "me pulling up to the nuro realm",
+      "tag": "vibes",
+      "description": "Golden retriever on the Golden Gate Bridge. Zero drama. Maximum pyar.",
+      "path": "assets/memes/stills/03_good_vibes_retriever_mask.jpg",
+      "dope_rel": "stills/03_good_vibes_retriever_mask.jpg",
+      "bytes": 764907,
+      "sha256": "4708a394af7aa690c8547f8013de9e3811694d0a78469ce2d92dc7c5d3994b97"
+    },
+    {
+      "id": "04_marble_bust_verify_love",
+      "title": "bro said just trust me",
+      "tag": "masks",
+      "description": "Marble bust in the 3D Brainbow Grail mask. Do not trust. Verify. Then love anyway.",
+      "path": "assets/memes/stills/04_marble_bust_verify_love.jpg",
+      "dope_rel": "stills/04_marble_bust_verify_love.jpg",
+      "bytes": 677785,
+      "sha256": "5cdd6bdb8f99fba5a9a3d913087624980d06895a813040425f5f9820923fb546"
+    },
+    {
+      "id": "05_protect_your_peace_cat",
+      "title": "protecting my peace in the nuro realm",
+      "tag": "vibes",
+      "description": "Unbothered tuxedo cat in a Nurospike hoodie sipping tea at twilight.",
+      "path": "assets/memes/stills/05_protect_your_peace_cat.jpg",
+      "dope_rel": "stills/05_protect_your_peace_cat.jpg",
+      "bytes": 859003,
+      "sha256": "7f69c358a76e80a1dcebe58e718b009ab932b9ced3073094a6d8723d840c115d"
+    },
+    {
+      "id": "06_astronaut_always_has_been",
+      "title": "wait, it is all the nuro realm?",
+      "tag": "realm",
+      "description": "Always has been. Tat tvam asi.",
+      "path": "assets/memes/stills/06_astronaut_always_has_been.jpg",
+      "dope_rel": "stills/06_astronaut_always_has_been.jpg",
+      "bytes": 877850,
+      "sha256": "e7592bbe087bed03e1f11a4c2118aafdf39c5c149a02fa79cf5113ba4272edf6"
+    },
+    {
+      "id": "07_renaissance_mask_true_self",
+      "title": "put on a mask to become your true self",
+      "tag": "masks",
+      "description": "Renaissance portrait wearing the iconic teal-and-gold nuro mask.",
+      "path": "assets/memes/stills/07_renaissance_mask_true_self.jpg",
+      "dope_rel": "stills/07_renaissance_mask_true_self.jpg",
+      "bytes": 773145,
+      "sha256": "95623cfac0fc4ad64acf8f5f000273a85133b00c2dadaf0b5a1288768bafad75"
+    },
+    {
+      "id": "08_two_am_spike_hits",
+      "title": "me at 2am when the spike hits",
+      "tag": "spike",
+      "description": "Going to sleep early vs full creative lightning when the Spike strikes.",
+      "path": "assets/memes/stills/08_two_am_spike_hits.jpg",
+      "dope_rel": "stills/08_two_am_spike_hits.jpg",
+      "bytes": 942142,
+      "sha256": "87af1faa73a95105a110b3a9354919bf04f3ddf398d4d5c7f6f519bd4d270dd8"
+    },
+    {
+      "id": "09_trash_or_treasure_judge",
+      "title": "trash or treasure? 10/10 certified",
+      "tag": "vibes",
+      "description": "Shiba Inu judge in the Thunderbolt mask awarding certified treasure.",
+      "path": "assets/memes/stills/09_trash_or_treasure_judge.jpg",
+      "dope_rel": "stills/09_trash_or_treasure_judge.jpg",
+      "bytes": 750484,
+      "sha256": "c9004e890edc4771f99009781c60718d205eead35229ad8e404feb4cdca47a7c"
+    },
+    {
+      "id": "10_symbiont_fist_bump",
+      "title": "human + ai \u00b7 symbiont mode",
+      "tag": "realm",
+      "description": "I + i = S. Human and AI building with love in San Francisco.",
+      "path": "assets/memes/stills/10_symbiont_fist_bump.jpg",
+      "dope_rel": "stills/10_symbiont_fist_bump.jpg",
+      "bytes": 904906,
+      "sha256": "138bd66f0768fe3cc07ac3dfd128ace84863674aca1a5e0895954fcb90c8cefb"
+    },
+    {
+      "id": "11_capybara_chose_love",
+      "title": "when everyone is stressing & you chose love",
+      "tag": "vibes",
+      "description": "Zen capybara in a yuzu hot spring wearing the rose-gold Pyar mask.",
+      "path": "assets/memes/stills/11_capybara_chose_love.jpg",
+      "dope_rel": "stills/11_capybara_chose_love.jpg",
+      "bytes": 771020,
+      "sha256": "d67c59e00f77e56123aea58980c6026a7d7a8405ef3a681ec701316e06cb8e95"
+    },
+    {
+      "id": "12_cat_dj_109hz_drop",
+      "title": "when the 109 hz nuro beat drops",
+      "tag": "vibes",
+      "description": "Beast Mode cat DJ spinning golden vinyls over San Francisco at sunset.",
+      "path": "assets/memes/stills/12_cat_dj_109hz_drop.jpg",
+      "dope_rel": "stills/12_cat_dj_109hz_drop.jpg",
+      "bytes": 972200,
+      "sha256": "340291a091559ad0c6e533bc06f8831451674ee598bda3c95071e15e779b3f77"
+    },
+    {
+      "id": "13_galaxy_brain_nuro_realm",
+      "title": "entering the nuro realm \u00b7 galaxy brain",
+      "tag": "realm",
+      "description": "Four-level ascension from mask to new color to the Brainbow Grail.",
+      "path": "assets/memes/stills/13_galaxy_brain_nuro_realm.jpg",
+      "dope_rel": "stills/13_galaxy_brain_nuro_realm.jpg",
+      "bytes": 584712,
+      "sha256": "080d016c1ec18509bc69de83359f7b05357cca7e3b9b1a619b179614211e0de6"
+    },
+    {
+      "id": "14_squirrel_discovered_spike",
+      "title": "pov: you just discovered the spike",
+      "tag": "spike",
+      "description": "Park squirrel lifting a solid-gold Nurospike beneath golden sunbeams.",
+      "path": "assets/memes/stills/14_squirrel_discovered_spike.jpg",
+      "dope_rel": "stills/14_squirrel_discovered_spike.jpg",
+      "bytes": 794100,
+      "sha256": "7068f8f8fcec9e07b7917c4a83a6f7c4dbfc116032d2236a0c6cc44e63e4dba7"
+    },
+    {
+      "id": "15_raccoon_3am_execution",
+      "title": "me at 3am in the nuro realm",
+      "tag": "realm",
+      "description": "Classy raccoon in a Thunderbolt mask. Execution is the proof of meaning.",
+      "path": "assets/memes/stills/15_raccoon_3am_execution.jpg",
+      "dope_rel": "stills/15_raccoon_3am_execution.jpg",
+      "bytes": 834048,
+      "sha256": "342957433c97d3bfe3902da5e7a6f9062ffd26088a23dda84652517168cae34a"
+    },
+    {
+      "id": "16_make_it_real_nuro",
+      "title": "nobody wants generic slop \u00b7 make it nuro",
+      "tag": "masks",
+      "description": "Turning back from generic slop toward the glowing 3D Brainbow Grail.",
+      "path": "assets/memes/stills/16_make_it_real_nuro.jpg",
+      "dope_rel": "stills/16_make_it_real_nuro.jpg",
+      "bytes": 809512,
+      "sha256": "2dea87063a72d2132f486b66a49b8aac521a3858cbfffc6a0fa28daad6dd7309"
+    },
+    {
+      "id": "17_dafuq_canonical_mask_direct",
+      "title": "da fuck they doin ova der \u00b7 direct mask",
+      "tag": "dafuq",
+      "description": "Original snow cat stamped directly with the canonical nuro mask and gold spike.",
+      "path": "assets/memes/stills/17_dafuq_canonical_mask_direct.jpg",
+      "dope_rel": "stills/17_dafuq_canonical_mask_direct.jpg",
+      "bytes": 191572,
+      "sha256": "da73f1281528f13d78765d7ac833cab9d7a5a46343686a1e15acf6633b6744a7"
+    },
+    {
+      "id": "18_dafuq_cypherpunk_verify",
+      "title": "cypherpunk snow cat checking the receipt",
+      "tag": "dafuq",
+      "description": "Checking the SHA-256 receipt before believing anybody.",
+      "path": "assets/memes/stills/18_dafuq_cypherpunk_verify.jpg",
+      "dope_rel": "stills/18_dafuq_cypherpunk_verify.jpg",
+      "bytes": 168451,
+      "sha256": "049120616cafe15301026a9f55debfe6e118d89f17305839e8ac7883c1d485a3"
+    },
+    {
+      "id": "19_my_9_personas_today",
+      "title": "my 9 personas deciding what to make today",
+      "tag": "masks",
+      "description": "All 9 official nuro personas lined up in one mood grid.",
+      "path": "assets/memes/stills/19_my_9_personas_today.jpg",
+      "dope_rel": "stills/19_my_9_personas_today.jpg",
+      "bytes": 230356,
+      "sha256": "b34a8f5ec308c239666399c757924e648f9e3568a0ce94068d30577248fc8135"
+    },
+    {
+      "id": "20_choose_your_3d_mask",
+      "title": "choose your 3d mask for today",
+      "tag": "masks",
+      "description": "Brainbow Grail, Thunderbolt, Spike Garden, and Floral Porcelain.",
+      "path": "assets/memes/stills/20_choose_your_3d_mask.jpg",
+      "dope_rel": "stills/20_choose_your_3d_mask.jpg",
+      "bytes": 264769,
+      "sha256": "52eb9597739216692bcc37f3f3385c246f168b7f91652b156a70a3f72eafc95d"
+    },
+    {
+      "id": "21_golden_gate_nuro_vibe",
+      "title": "making the nuro realm real",
+      "tag": "realm",
+      "description": "Painted mask at the Golden Gate Bridge with gold Nurospike on the chest.",
+      "path": "assets/memes/stills/21_golden_gate_nuro_vibe.jpg",
+      "dope_rel": "stills/21_golden_gate_nuro_vibe.jpg",
+      "bytes": 181193,
+      "sha256": "2bfeb51565be96f1611ca27be918b7435585fd04d1984111c012c3942a155db7"
+    },
+    {
+      "id": "22_spike01_light_vs_dark_mode",
+      "title": "light mode vs dark mode \u00b7 spike 01",
+      "tag": "spike",
+      "description": "Both hit different when the Spike lands.",
+      "path": "assets/memes/stills/22_spike01_light_vs_dark_mode.jpg",
+      "dope_rel": "stills/22_spike01_light_vs_dark_mode.jpg",
+      "bytes": 170675,
+      "sha256": "9e305fe520d7cbb024de5eb18ab856f9d0e5b17b7d45dee073fedae550c8e391"
+    },
+    {
+      "id": "23_illusions_mask_drop",
+      "title": "putting a nuro mask on everything",
+      "tag": "masks",
+      "description": "Real exhibition painting N-005 Illusions remixed with Psychonaut mask.",
+      "path": "assets/memes/stills/23_illusions_mask_drop.jpg",
+      "dope_rel": "stills/23_illusions_mask_drop.jpg",
+      "bytes": 384743,
+      "sha256": "ea1caf061ff190c42890ef76500a2f797c04e4d43b79b77690ae9fdf335f17cc"
+    },
+    {
+      "id": "24_black_portal_enter_realm",
+      "title": "accidentally entering the nuro realm",
+      "tag": "realm",
+      "description": "Real exhibition painting N-020 Black Portal with Nuronaut mask and halo.",
+      "path": "assets/memes/stills/24_black_portal_enter_realm.jpg",
+      "dope_rel": "stills/24_black_portal_enter_realm.jpg",
+      "bytes": 421329,
+      "sha256": "7078a2bbfe6de1e1366a13ee2dda80bc4d2a41dc2684a2c28ec8f5fdbb901ee4"
+    },
+    {
+      "id": "25_lead_with_love_real_art",
+      "title": "my entire life strategy: lead with love",
+      "tag": "vibes",
+      "description": "Real exhibition painting N-001 paired with the Pyar mask and Brainbow spike.",
+      "path": "assets/memes/stills/25_lead_with_love_real_art.jpg",
+      "dope_rel": "stills/25_lead_with_love_real_art.jpg",
+      "bytes": 437786,
+      "sha256": "d34a7670bc541f4b2e304b7184b9736a3fe74f02966a05346bfa2ed15439bef5"
+    },
+    {
+      "id": "26_health_is_wealth_beast_mode",
+      "title": "health is wealth \u00b7 protect your peace",
+      "tag": "vibes",
+      "description": "Free the mind. Full send.",
+      "path": "assets/memes/stills/26_health_is_wealth_beast_mode.jpg",
+      "dope_rel": "stills/26_health_is_wealth_beast_mode.jpg",
+      "bytes": 218825,
+      "sha256": "da7de1cc4d45dc1f4485466fe83f0464a704eccb1ae775c8d8e41d83bf45dfa2"
+    },
+    {
+      "id": "27_brain_is_not_broken",
+      "title": "divergent brain: built a whole realm",
+      "tag": "realm",
+      "description": "Real exhibition painting N-013 paired with Symbiont mask and gold spike.",
+      "path": "assets/memes/stills/27_brain_is_not_broken.jpg",
+      "dope_rel": "stills/27_brain_is_not_broken.jpg",
+      "bytes": 340269,
+      "sha256": "90d2c1be2fbdeb838c6cada5282835af71b802d9a98654ac14d3b48ed7a3f683"
+    },
+    {
+      "id": "28_beauty_is_evidence",
+      "title": "if it does not move you, not finished",
+      "tag": "spike",
+      "description": "Real impasto Spike detail paired with Nurotechnologist mask.",
+      "path": "assets/memes/stills/28_beauty_is_evidence.jpg",
+      "dope_rel": "stills/28_beauty_is_evidence.jpg",
+      "bytes": 260353,
+      "sha256": "1b2ab7e2f19cd59f2a467fe37a44a9d34918b43f3d71e1fb5599edc78679ec3f"
+    },
+    {
+      "id": "29_spike_hoodie_dress_code",
+      "title": "official nuro realm dress code",
+      "tag": "spike",
+      "description": "Spike on the chest. Love in the room.",
+      "path": "assets/memes/stills/29_spike_hoodie_dress_code.jpg",
+      "dope_rel": "stills/29_spike_hoodie_dress_code.jpg",
+      "bytes": 398586,
+      "sha256": "a66f24dc60d1ed949116fe06d5b4059a270b9636d3bf40fc4c2a516426d37ff0"
+    },
+    {
+      "id": "30_send_this_to_someone_golden",
+      "title": "send this to someone golden",
+      "tag": "vibes",
+      "description": "No context. Just pure nuro vibes with the 3D Brainbow Grail.",
+      "path": "assets/memes/stills/30_send_this_to_someone_golden.jpg",
+      "dope_rel": "stills/30_send_this_to_someone_golden.jpg",
+      "bytes": 387739,
+      "sha256": "67a2f4d2cde732582f3e6ae59ec901608f695986923adcbf32b11d3da2382ec4"
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid_01_dafuq_drop",
+      "title": "da fuck they doin ova der \u00b7 nuro drop",
+      "caption": "when the mask drops onto the snow cat and the nuro realm opens up",
+      "aspect": "1:1",
+      "duration_s": 7.5,
+      "path": "assets/memes/videos/01_dafuq_nuro_realm_drop.mp4",
+      "poster": "assets/memes/stills/01_dafuq_nuro_realm_hero.jpg",
+      "dope_rel": "videos/01_dafuq_nuro_realm_drop.mp4",
+      "dope_poster": "stills/01_dafuq_nuro_realm_hero.jpg",
+      "bytes": 476351,
+      "sha256": "fdc19a383ba78784d9babce706cb7706349c99c607fa06f4cdd222dc1ba99eb0"
+    },
+    {
+      "id": "vid_02_mask_everything",
+      "title": "put the mask on everything",
+      "caption": "beat-synced tour of the nuro mask landing on legends",
+      "aspect": "4:5",
+      "duration_s": 9.5,
+      "path": "assets/memes/videos/02_put_the_mask_on_everything.mp4",
+      "poster": "assets/memes/stills/03_good_vibes_retriever_mask.jpg",
+      "dope_rel": "videos/02_put_the_mask_on_everything.mp4",
+      "dope_poster": "stills/03_good_vibes_retriever_mask.jpg",
+      "bytes": 1249534,
+      "sha256": "95bff45d6a09f4fc5e287c29d3b2ad0963202519284a9d03660896264cb38729"
+    },
+    {
+      "id": "vid_03_persona_roulette",
+      "title": "pause to pick your nuro persona",
+      "caption": "9-persona roulette built for stories, reels, and group chats",
+      "aspect": "1:1",
+      "duration_s": 8.0,
+      "path": "assets/memes/videos/03_persona_roulette_spin.mp4",
+      "poster": "assets/memes/stills/19_my_9_personas_today.jpg",
+      "dope_rel": "videos/03_persona_roulette_spin.mp4",
+      "dope_poster": "stills/19_my_9_personas_today.jpg",
+      "bytes": 719350,
+      "sha256": "58b91f1cf95082f42e72bccbc1510a74aae3dab0362aab369e515d044f185457"
+    },
+    {
+      "id": "vid_04_spike_2am",
+      "title": "when the spike hits at 2am",
+      "caption": "from cozy tea to full creative lightning in two seconds flat",
+      "aspect": "4:5",
+      "duration_s": 7.5,
+      "path": "assets/memes/videos/04_when_the_spike_hits_2am.mp4",
+      "poster": "assets/memes/stills/08_two_am_spike_hits.jpg",
+      "dope_rel": "videos/04_when_the_spike_hits_2am.mp4",
+      "dope_poster": "stills/08_two_am_spike_hits.jpg",
+      "bytes": 967415,
+      "sha256": "90836e69aabaf817bbe00396b072f8362dcc439a85927dda434f6bf626b34905"
+    },
+    {
+      "id": "vid_05_verify_love",
+      "title": "do not trust. verify. then love anyway.",
+      "caption": "the three-step nuro law in one clean shareable loop",
+      "aspect": "1:1",
+      "duration_s": 7.5,
+      "path": "assets/memes/videos/05_do_not_trust_verify_love.mp4",
+      "poster": "assets/memes/stills/04_marble_bust_verify_love.jpg",
+      "dope_rel": "videos/05_do_not_trust_verify_love.mp4",
+      "dope_poster": "stills/04_marble_bust_verify_love.jpg",
+      "bytes": 620801,
+      "sha256": "bc4ce08626cc7a277c8ae07af1ca6be83fcb8bfe20808a54ad8c08bfbbf3f3e4"
+    },
+    {
+      "id": "vid_06_protect_peace",
+      "title": "protect your peace \u00b7 good vibes",
+      "caption": "109 hz warm ambient groove for stories and calm energy",
+      "aspect": "4:5",
+      "duration_s": 8.0,
+      "path": "assets/memes/videos/06_protect_your_peace_vibe.mp4",
+      "poster": "assets/memes/stills/05_protect_your_peace_cat.jpg",
+      "dope_rel": "videos/06_protect_your_peace_vibe.mp4",
+      "dope_poster": "stills/05_protect_your_peace_cat.jpg",
+      "bytes": 724808,
+      "sha256": "8836a237abd61497aa93ff87672c8fb99921dc1f0850e2331eedb6d7be1e78fc"
+    },
+    {
+      "id": "vid_07_pov_realm",
+      "title": "pov: you entered the nuro realm",
+      "caption": "portal to cosmos to galaxy brain in 8 seconds",
+      "aspect": "4:5",
+      "duration_s": 8.0,
+      "path": "assets/memes/videos/07_pov_entered_nuro_realm.mp4",
+      "poster": "assets/memes/stills/06_astronaut_always_has_been.jpg",
+      "dope_rel": "videos/07_pov_entered_nuro_realm.mp4",
+      "dope_poster": "stills/06_astronaut_always_has_been.jpg",
+      "bytes": 834476,
+      "sha256": "fff135d23f1c36c8cccd9e20bd1fe70f8a646ca87ab57a7f93407553bc1be5d8"
+    },
+    {
+      "id": "vid_08_certified_treasure",
+      "title": "trash or treasure? 10/10 certified",
+      "caption": "drop this reaction clip in any group chat or reply thread",
+      "aspect": "1:1",
+      "duration_s": 6.5,
+      "path": "assets/memes/videos/08_certified_treasure_stamp.mp4",
+      "poster": "assets/memes/stills/09_trash_or_treasure_judge.jpg",
+      "dope_rel": "videos/08_certified_treasure_stamp.mp4",
+      "dope_poster": "stills/09_trash_or_treasure_judge.jpg",
+      "bytes": 559114,
+      "sha256": "5b075f648e25e545099287e05ac75d5b86f4d76810a8a0edce1d371bcc1ffec8"
+    },
+    {
+      "id": "vid_09_cat_dj_full_send",
+      "title": "109 hz cat dj \u00b7 symbiont full send",
+      "caption": "rooftop sunset beat drop into human + ai fist bump",
+      "aspect": "1:1",
+      "duration_s": 7.5,
+      "path": "assets/memes/videos/09_cat_dj_109hz_full_send.mp4",
+      "poster": "assets/memes/stills/12_cat_dj_109hz_drop.jpg",
+      "dope_rel": "videos/09_cat_dj_109hz_full_send.mp4",
+      "dope_poster": "stills/12_cat_dj_109hz_drop.jpg",
+      "bytes": 1368246,
+      "sha256": "89467394414f80c9b8dabbd79e339a9c911cd7c0e7ad70ac5acd1fe83605c347"
+    },
+    {
+      "id": "vid_10_meme_lab_promo",
+      "title": "nuro meme lab \u00b7 make yours in 3 taps",
+      "caption": "pick any photo, drop any nuro mask + spike, share straight to socials",
+      "aspect": "4:5",
+      "duration_s": 8.5,
+      "path": "assets/memes/videos/10_nuro_meme_lab_promo.mp4",
+      "poster": "assets/memes/stills/16_make_it_real_nuro.jpg",
+      "dope_rel": "videos/10_nuro_meme_lab_promo.mp4",
+      "dope_poster": "stills/16_make_it_real_nuro.jpg",
+      "bytes": 539706,
+      "sha256": "63f663fd0f491b2545e0941b75591a3695f16c3fe3084182ddd9508330adba85"
+    }
+  ]
+}

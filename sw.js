@@ -1,25 +1,60 @@
-'use strict';
-const prefix='nuro-spikes:'+self.registration.scope+':';
-const cacheName=prefix+'867fa62c7f5cba551085';
-const files=["./pyar.webp", "./inner-beauty.webp", "./free-the-mind.webp", "./the-shield.webp", "./the-golden-spiral.webp", "./trash-or-treasure.webp", "./the-three-ring-circus.webp", "./illusions.webp", "./the-purple-portal.webp", "./the-symbiotic-mind.webp", "./the-revisitation.webp", "./nuro.webp", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./manifest.webmanifest", "./index.html"];
-const urls=new Set(files.map(path=>new URL(path,self.registration.scope).href));
-self.addEventListener('install',event=>{
-  event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(files.map(path=>new Request(path,{cache:'reload'})))));
+// Offline-first Service Worker for nuro spikes iPhone PWA.
+// Caches the exhibition shell, fonts, catalog JSON, and viewed plates.
+// Media MP4 streams bypass cache so range requests stream cleanly from the gallery server.
+const CACHE_NAME = "nuro-spikes-shell-v3";
+const CORE_ASSETS = [
+  "./",
+  "./index.html",
+  "./manifest.webmanifest",
+  "./css/app.css",
+  "./js/app.js",
+  "./js/guest_pass.js",
+  "./js/nuro_avatar.js",
+  "./js/guardrail_qa.js",
+  "./js/qr_scanner.js",
+  "./js/sha256_fallback.js",
+  "./js/meme_studio.js",
+  "./vendor/jsQR.js",
+  "./data/spikes_tour_catalog.json",
+  "./data/meme_vault.json",
+  "./fonts/NUE-Read-II-Regular.woff2",
+  "./fonts/Nueblack-Regular.woff2",
+  "./assets/avatar/nuro-guide-mask.jpg",
+  "./assets/avatar/spike-lead-cover.jpg",
+  "./assets/icons/nuro-icon-192.png",
+  "./assets/icons/nuro-icon-512.png"
+];
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).then(() => self.skipWaiting())
+  );
 });
-self.addEventListener('activate',event=>{
-  event.waitUntil((async()=>{
-    const keys=await caches.keys();
-    await Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==cacheName).map(k=>caches.delete(k)));
-    await self.clients.claim();
-  })());
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+    ).then(() => self.clients.claim())
+  );
 });
-self.addEventListener('fetch',event=>{
-  const req=event.request;
-  const url=new URL(req.url);
-  if(req.method!=='GET'||url.origin!==location.origin)return;
-  if(req.mode==='navigate')url.search='';
-  url.hash='';
-  const path=url.href===self.registration.scope?new URL('index.html',self.registration.scope).href:url.href;
-  if(!urls.has(path))return;
-  event.respondWith(caches.open(cacheName).then(cache=>cache.match(path)).then(hit=>hit||fetch(req)));
+
+self.addEventListener("fetch", (event) => {
+  const url = new URL(event.request.url);
+  if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
+  // Never cache range-streamed MP4 video endpoints or API health probes
+  if (url.pathname.startsWith("/media/") || url.pathname.startsWith("/api/") || url.pathname.endsWith(".mp4")) return;
+
+  event.respondWith(
+    caches.match(event.request).then((cached) => {
+      if (cached) return cached;
+      return fetch(event.request).then((resp) => {
+        if (resp && resp.status === 200 && resp.type === "basic") {
+          const clone = resp.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return resp;
+      });
+    })
+  );
 });

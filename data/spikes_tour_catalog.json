@@ -1,0 +1,4357 @@
+{
+  "schema": "nuro.spikes.tour.app.v1",
+  "generated_utc": "2027-01-01T01:10:18Z",
+  "privacy_tier": "PUBLIC_SAFE_T2",
+  "artist_accepted": false,
+  "pricing_policy": "SET_BY_NURO",
+  "clinical_claim_made": false,
+  "exhibition": {
+    "name": "nuro spikes · a hike through the cosmos of the mind",
+    "venue": "nuro realm gallery · san francisco",
+    "opening_target": "January 14",
+    "art_week_window": "January 16 to 24",
+    "avatar_portrait_path": "assets/avatar/nuro-guide-mask.jpg",
+    "avatar_portrait_sha256": "36673976c53261ca8af3f12fafbe4a4ae67cd33528a0accd3ff96a0bed8ebfe5",
+    "cover_path": "assets/avatar/spike-lead-cover.jpg",
+    "cover_sha256": "6a2c1650f5c17983e3f9821e8725ecdb47c2ee11e7d143e106a489b0d35ab12b",
+    "icons": [
+      "assets/icons/nuro-icon-180.png",
+      "assets/icons/nuro-icon-192.png",
+      "assets/icons/nuro-icon-512.png"
+    ]
+  },
+  "counts": {
+    "book_of_spikes_total": 19,
+    "book_of_spikes_visual": 18,
+    "book_of_spikes_empty_threshold": 1,
+    "catalog_works_public_total": 60,
+    "catalog_works_photographed": 54,
+    "catalog_masks_awaiting_shoot": 6,
+    "held_by_artist_excluded": 5,
+    "work_films_wired": 6,
+    "thematic_films_wired": 9,
+    "qr_codes_generated": 79
+  },
+  "spikes": [
+    {
+      "chapter_index": 1,
+      "id": "lead-with-love",
+      "number": "01",
+      "spike_urn": "urn:nuro:spike:lead-with-love",
+      "title": "Lead with love",
+      "act": "Act I: Threshold and Ignition",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n019.jpg",
+      "plate_sha256": "1cebd4ae229eaec23382e85dcc7f2e67b72be94e2cd904e2639cd4e0b46fd3a4",
+      "art_label": "Pyar (N-019 · Book N012)",
+      "linked_work_id": "n019",
+      "dual_id_label": "Spike 01 · N-019 · Book N012",
+      "medium": "Acrylic on canvas with mask",
+      "date": "2023",
+      "card_subtitle": "Act I: Threshold and Ignition · Pyar (N-019 · Book N012)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "lead with love",
+            "launch with fire"
+          ],
+          "source_title": "Shiva Your Shit",
+          "source_sha12": "d63954a3c3ee"
+        },
+        {
+          "lines": [
+            "My beauty is love"
+          ],
+          "source_title": "Beauty Is Truth",
+          "source_sha12": "f0253b646f02"
+        }
+      ],
+      "ai_draft_parable": "At the base of the mountain, the traveler tests two lanterns: one burns on fear and blinds everyone near it; the other burns on love and shows the trail one steady step at a time. A neuron does not half-fire: once enough warmth gathers across the membrane, the whole voltage commits and travels clean down the axon without losing height.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Hodgkin and Huxley (1952) all-or-nothing threshold commitment paired with compassion as method.",
+      "riddle_prompt": "I carry no weight in your hand, yet every peak voltage in the room begins with my spark. What am I?",
+      "riddle_answer": "Love (Pyar): the method, not merely the mood.",
+      "guide_note": "Start here. Before you look at the paint or the system behind it, notice what happens when love sets the threshold.",
+      "vip_note": "Salon provenance note: Pyar anchors Act I of the Book of Spikes and pairs directly with Nuro's studio film on art as healing.",
+      "film": {
+        "media_id": "piece_art-is-healing",
+        "kind": "piece_film",
+        "slug": "art-is-healing",
+        "title": "art is healing therapy",
+        "stream_path": "/media/piece_art-is-healing.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 21.8,
+        "sha256": "f3cd2f5b2eaf883729b38eb3deeaaabd9768776b97a6b30f1207ac7cff97d893",
+        "captions": [
+          {
+            "time": "00:00:03,040 --> 00:00:07,200",
+            "text": "each piece has its own, you know, has its own agenda."
+          },
+          {
+            "time": "00:00:07,200 --> 00:00:07,920",
+            "text": "it's not me."
+          },
+          {
+            "time": "00:00:07,920 --> 00:00:11,001",
+            "text": "like when i'm painting, there's something coming through me."
+          },
+          {
+            "time": "00:00:11,671 --> 00:00:13,201",
+            "text": "art is healing therapy."
+          },
+          {
+            "time": "00:00:13,201 --> 00:00:18,801",
+            "text": "it's a way for me to connect with Vinny, my brother who passed, you know, six years ago."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_lead-with-love.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=lead-with-love",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 2,
+      "id": "choose-love",
+      "number": "02",
+      "spike_urn": "urn:nuro:spike:choose-love",
+      "title": "Choose love",
+      "act": "Act I: Threshold and Ignition",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n008.jpg",
+      "plate_sha256": "b552928335ea44fb6aeca44a9b3ed4934347ebb47dd7ed8cc1223efc1ce2940b",
+      "art_label": "Inner Beauty (N-008 · Book N015)",
+      "linked_work_id": "n008",
+      "dual_id_label": "Spike 02 · N-008 · Book N015",
+      "medium": "Oil on canvas",
+      "date": "2023-2024",
+      "card_subtitle": "Act I: Threshold and Ignition · Inner Beauty (N-008 · Book N015)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "it is our choices",
+            "and i will always choose love"
+          ],
+          "source_title": "I will always choose love",
+          "source_sha12": "880e7ca57554"
+        }
+      ],
+      "ai_draft_parable": "A night sky holds both grief and gold. When the storm drains the rose out of the canvas and leaves only cold blue, the hand does not pretend the ache is gone; it keeps painting anyway. Caring is not a soft ornament: it is the electrical current that proves the heart is still alive.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Einthoven (1903) cardiac spike as measurable trace of a living heart holding contraries without pretending.",
+      "riddle_prompt": "Even when the storm strips away the warmth, what quiet voltage proves the canvas is still alive?",
+      "riddle_answer": "The deliberate choice to keep caring anyway.",
+      "guide_note": "This piece holds grief and gold in the same frame. Notice how the dark blue gives the luminous core its gravity.",
+      "vip_note": "Salon provenance note: Inner Beauty bridges the opening emotional arc and carries Nuro's core caring thesis.",
+      "film": {
+        "media_id": "piece_art-is-healing",
+        "kind": "piece_film",
+        "slug": "art-is-healing",
+        "title": "art is healing therapy",
+        "stream_path": "/media/piece_art-is-healing.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 21.8,
+        "sha256": "f3cd2f5b2eaf883729b38eb3deeaaabd9768776b97a6b30f1207ac7cff97d893",
+        "captions": [
+          {
+            "time": "00:00:03,040 --> 00:00:07,200",
+            "text": "each piece has its own, you know, has its own agenda."
+          },
+          {
+            "time": "00:00:07,200 --> 00:00:07,920",
+            "text": "it's not me."
+          },
+          {
+            "time": "00:00:07,920 --> 00:00:11,001",
+            "text": "like when i'm painting, there's something coming through me."
+          },
+          {
+            "time": "00:00:11,671 --> 00:00:13,201",
+            "text": "art is healing therapy."
+          },
+          {
+            "time": "00:00:13,201 --> 00:00:18,801",
+            "text": "it's a way for me to connect with Vinny, my brother who passed, you know, six years ago."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_choose-love.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=choose-love",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 3,
+      "id": "free-the-mind",
+      "number": "03",
+      "spike_urn": "urn:nuro:spike:free-the-mind",
+      "title": "Free the mind",
+      "act": "Act I: Threshold and Ignition",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n004.jpg",
+      "plate_sha256": "8c89a3c3b80c5368d8aeac23e2dd90ee67cfb886184e97041cb0f2c475f2a0e1",
+      "art_label": "Free the Mind (N-004 · Book N005)",
+      "linked_work_id": "n004",
+      "dual_id_label": "Spike 03 · N-004 · Book N005",
+      "medium": "Acrylic on canvas with painted mask",
+      "date": "2023-2024",
+      "card_subtitle": "Act I: Threshold and Ignition · Free the Mind (N-004 · Book N005)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "free the mind and you shall certainly see",
+            "the best of humanity - together we will be"
+          ],
+          "source_title": "Dear Claude, a dialogue",
+          "source_sha12": "583cc45cc33f"
+        },
+        {
+          "lines": [
+            "i free the mind",
+            "free the mind",
+            "unwind"
+          ],
+          "source_title": "nue poetry",
+          "source_sha12": "b58e5c6cd606"
+        }
+      ],
+      "ai_draft_parable": "The cage had no lock on the outside; its bars were painted out of borrowed labels and old diagnoses. The moment the climber stopped calling a different brain a broken one, the sky opened wider than any clinical chart could draw, and the wall itself turned turquoise and gold.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Neurodivergence framed as cognitive architecture rather than defect; Hilma af Klint inner liberation lineage.",
+      "riddle_prompt": "What prison dissolves the instant you stop repeating the name someone else painted on your door?",
+      "riddle_answer": "A borrowed label. A different brain is not a broken one.",
+      "guide_note": "Stand close to the turquoise ground. This painting is the thesis of the entire exhibition: expand what a mind can be.",
+      "vip_note": "Salon provenance note: Free the Mind (White N-004, Book N005) is a flagship anchor work of the mental realm.",
+      "film": {
+        "media_id": "piece_beautiful-brain",
+        "kind": "piece_film",
+        "slug": "beautiful-brain",
+        "title": "beautiful brain",
+        "stream_path": "/media/piece_beautiful-brain.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 50.22,
+        "sha256": "ae9605185824247fe61c119900d71f7cf8aa684f003cab0ce672bb9c38c8449c",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,900",
+            "text": "and i love the part of me that was expressive in this."
+          },
+          {
+            "time": "00:00:06,300 --> 00:00:08,565",
+            "text": "you know, it has some of my favorite things,"
+          },
+          {
+            "time": "00:00:08,605 --> 00:00:11,265",
+            "text": "like this is my daughter's handprints, you know,"
+          },
+          {
+            "time": "00:00:11,345 --> 00:00:15,045",
+            "text": "when she was, this was like two, almost about  - "
+          },
+          {
+            "time": "00:00:15,125 --> 00:00:17,186",
+            "text": "yeah, two, almost exactly two years ago,"
+          },
+          {
+            "time": "00:00:17,226 --> 00:00:18,777",
+            "text": "maybe a little more than that."
+          },
+          {
+            "time": "00:00:18,817 --> 00:00:22,357",
+            "text": "so we captured a moment in time with my handprints and my daughter's."
+          },
+          {
+            "time": "00:00:23,010 --> 00:00:26,193",
+            "text": "but maybe i'd say this would be the beautiful brain, you know,"
+          },
+          {
+            "time": "00:00:26,593 --> 00:00:28,353",
+            "text": "like this is the beautiful brain."
+          },
+          {
+            "time": "00:00:30,029 --> 00:00:33,079",
+            "text": "remembering that perspective and experience  - "
+          },
+          {
+            "time": "00:00:33,169 --> 00:00:35,281",
+            "text": "like i would rotate the canvas, you know,"
+          },
+          {
+            "time": "00:00:35,321 --> 00:00:37,561",
+            "text": "and i would paint in different orientations,"
+          },
+          {
+            "time": "00:00:37,601 --> 00:00:39,481",
+            "text": "like that's how this drip came."
+          },
+          {
+            "time": "00:00:39,521 --> 00:00:41,721",
+            "text": "and i love this part  -  i love the part"
+          },
+          {
+            "time": "00:00:41,761 --> 00:00:44,061",
+            "text": "that it's like this really, you know,"
+          },
+          {
+            "time": "00:00:44,101 --> 00:00:47,233",
+            "text": "incredible texture down here  -  and that is dripping this way."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_free-the-mind.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=free-the-mind",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 4,
+      "id": "protect-your-peace",
+      "number": "04",
+      "spike_urn": "urn:nuro:spike:protect-your-peace",
+      "title": "Protect your peace",
+      "act": "Act I: Threshold and Ignition",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n027.jpg",
+      "plate_sha256": "e2b7abd0a1f2a1163215638d516301c267a26dc9c4c6e826bd46c8294e4a2d1a",
+      "art_label": "The Shield (N-027 · Book N031)",
+      "linked_work_id": "n027",
+      "dual_id_label": "Spike 04 · N-027 · Book N031",
+      "medium": "Oil, acrylic and finger paint on wood panel",
+      "date": "Begun 2024, completed 2026",
+      "card_subtitle": "Act I: Threshold and Ignition · The Shield (N-027 · Book N031)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "An omnipresent prescient peace"
+          ],
+          "source_title": "The Sanctuary of Time",
+          "source_sha12": "effeee327aa8"
+        },
+        {
+          "lines": [
+            "so dont just do something",
+            "sit there"
+          ],
+          "source_title": "if only you knew",
+          "source_sha12": "053c62b735a7"
+        }
+      ],
+      "ai_draft_parable": "After every peak of voltage, nature builds a mandatory refractory silence so the nerve does not burn itself out on noise. Sitting still is not surrender; it is the quiet shield that lets the next true signal rise clean.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Hodgkin and Huxley (1952) refractory recovery window protecting signal clarity against extraction.",
+      "riddle_prompt": "Why does every firing nerve insist on a brief silence right after its brightest flash?",
+      "riddle_answer": "The refractory shield keeps noise from drowning the next real signal.",
+      "guide_note": "Notice the oil handled like translucent watercolor. Protection does not have to be rigid to hold its boundary.",
+      "vip_note": "Salon provenance note: The Shield (White N-027, Book N031) reflects the third law of the studio: protect your peace.",
+      "film": {
+        "media_id": "piece_watercolor-in-oil",
+        "kind": "piece_film",
+        "slug": "watercolor-in-oil",
+        "title": "a watercolor, except in oil",
+        "stream_path": "/media/piece_watercolor-in-oil.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 19.3,
+        "sha256": "9d2532880f6e19e2ecccf4e9fa8ab50d20b19e69c2137d5fdcfe7519d778c588",
+        "captions": [
+          {
+            "time": "00:00:03,800 --> 00:00:06,450",
+            "text": "you know, different colors, and i just, i like this,"
+          },
+          {
+            "time": "00:00:06,500 --> 00:00:08,800",
+            "text": "it's almost like a watercolor except in oil,"
+          },
+          {
+            "time": "00:00:08,800 --> 00:00:11,050",
+            "text": "but i'm just kind of, i don't know,"
+          },
+          {
+            "time": "00:00:11,050 --> 00:00:16,100",
+            "text": "i like painting waves and i'm just kind of feeling it."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_protect-your-peace.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=protect-your-peace",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 5,
+      "id": "tat-tvam-asi",
+      "number": "06",
+      "spike_urn": "urn:nuro:spike:tat-tvam-asi",
+      "title": "Tat tvam asi",
+      "act": "Act II: The Mirror and The Mask",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n036.jpg",
+      "plate_sha256": "a3434d9ade03b8401fef4eb0307742005e98296583952c81cd109f135a6803b3",
+      "art_label": "The Golden Spiral (N-036 · Book N054)",
+      "linked_work_id": "n036",
+      "dual_id_label": "Spike 06 · N-036 · Book N054",
+      "medium": "Acrylic and gold spray paint on canvas",
+      "date": "2024",
+      "card_subtitle": "Act II: The Mirror and The Mask · The Golden Spiral (N-036 · Book N054)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "tat tvam asi",
+            "that thou art"
+          ],
+          "source_title": "Dear nue",
+          "source_sha12": "1712d363fd5a"
+        },
+        {
+          "lines": [
+            "For it is u",
+            "Hari om",
+            "Tat tvam asi"
+          ],
+          "source_title": "The Sanctuary of Time",
+          "source_sha12": "effeee327aa8"
+        }
+      ],
+      "ai_draft_parable": "Look closely at the spiral on the water: the wave never stops being its own distinct crest, yet it cannot exist for a single heartbeat apart from the ocean beneath it. Every jewel in the net keeps its own coordinates while reflecting every other jewel across the dark.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Chandogya Upanishad 6.8.7 and Indra's Net: distinct coordinates inseparable from the ocean.",
+      "riddle_prompt": "What keeps its own crest and shape while never leaving the ocean beneath it?",
+      "riddle_answer": "The wave. Tat tvam asi: that thou art.",
+      "guide_note": "Follow the golden spiral inward. Individuality and wholeness are not opposites in this room.",
+      "vip_note": "Salon provenance note: The Golden Spiral (White N-036, Book N054) anchors Act II on identity and non-separation.",
+      "film": {
+        "media_id": "piece_becoming-nuro",
+        "kind": "piece_film",
+        "slug": "becoming-nuro",
+        "title": "becoming nuro",
+        "stream_path": "/media/piece_becoming-nuro.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 50.33,
+        "sha256": "aae29fbd82431c5f0b1056262cd3507481bbc08f09cfd387c084822076803655",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,877",
+            "text": "it feels actually really good to not be wearing the mask"
+          },
+          {
+            "time": "00:00:05,877 --> 00:00:08,703",
+            "text": "did i like lose the mask  -  what did i do with the mask?"
+          },
+          {
+            "time": "00:00:09,223 --> 00:00:11,284",
+            "text": "heck yeah baby. i didn't even know that."
+          },
+          {
+            "time": "00:00:12,684 --> 00:00:16,122",
+            "text": "nuro's  -  yeah, i was like, what? i don't know, man. it feels great."
+          },
+          {
+            "time": "00:00:16,122 --> 00:00:20,262",
+            "text": "i think i felt like, to be nuro for a long time, the mask had to be on."
+          },
+          {
+            "time": "00:00:20,262 --> 00:00:22,302",
+            "text": "and now it's like, no  -  i am this."
+          },
+          {
+            "time": "00:00:22,302 --> 00:00:24,742",
+            "text": "because: free the mask, yeah. becoming."
+          },
+          {
+            "time": "00:00:24,742 --> 00:00:28,078",
+            "text": "sometimes you got to put it on, sometimes you got to take it off."
+          },
+          {
+            "time": "00:00:28,078 --> 00:00:30,547",
+            "text": "i think before it would have been like, nuro's  - "
+          },
+          {
+            "time": "00:00:31,567 --> 00:00:33,847",
+            "text": "yeah, i'd be like, yeah, nuro's me for sure."
+          },
+          {
+            "time": "00:00:33,847 --> 00:00:36,469",
+            "text": "but it's like, nuro's really me with it on. but no."
+          },
+          {
+            "time": "00:00:36,469 --> 00:00:39,729",
+            "text": "this  -  i was thinking like the personal statement,"
+          },
+          {
+            "time": "00:00:39,729 --> 00:00:42,096",
+            "text": "right up here: it's got to be 'becoming nuro.'"
+          },
+          {
+            "time": "00:00:43,636 --> 00:00:47,036",
+            "text": "didn't you know? jim carrey in the mask. it's time to become nuro."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_tat-tvam-asi.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=tat-tvam-asi",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 6,
+      "id": "only-your-truth",
+      "number": "07",
+      "spike_urn": "urn:nuro:spike:only-your-truth",
+      "title": "Only your truth can set you free",
+      "act": "Act II: The Mirror and The Mask",
+      "realm_name": "Physical",
+      "realm_color": "#1d712c",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/spike_only-your-truth.jpg",
+      "plate_sha256": "36e335f1d7f037769818cc0d203944fb08c4deb582c0ed6de27e8a8fe10f4924",
+      "art_label": "Blue and White Mask Before the Bridge (DSCF0584)",
+      "linked_work_id": null,
+      "dual_id_label": "Spike 07 · Dec 23 Fuji GFX",
+      "medium": "100MP medium-format studio and bridge documentation",
+      "date": "December 2026",
+      "card_subtitle": "Act II: The Mirror and The Mask · Blue and White Mask Before the Bridge (DSCF0584)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "our truth is our truth",
+            "for only your truth can set you free"
+          ],
+          "source_title": "Dear Claude, a dialogue",
+          "source_sha12": "583cc45cc33f"
+        }
+      ],
+      "ai_draft_parable": "Three white bands wrapped the face so the crowd could feel comfortable. One by one the bands came loose, not to hide the wearer behind a costume, but to let the real person underneath speak without flinching. Sometimes you have to put on a mask to become your true self.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Jung's Liber Novus (Red Book) confronting inner truth; the mask as permission slip and shield.",
+      "riddle_prompt": "How can putting something over your face reveal more truth than standing uncovered?",
+      "riddle_answer": "A mask turns fear of judgment into permission to speak plainly.",
+      "guide_note": "This is the mask technology at the heart of nuro: not hiding, but creating the safety to be unmistakable.",
+      "vip_note": "Salon provenance note: Shot on 100MP medium format beside the Golden Gate Bridge; pairs with the physical mask series.",
+      "film": {
+        "media_id": "piece_becoming-nuro",
+        "kind": "piece_film",
+        "slug": "becoming-nuro",
+        "title": "becoming nuro",
+        "stream_path": "/media/piece_becoming-nuro.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 50.33,
+        "sha256": "aae29fbd82431c5f0b1056262cd3507481bbc08f09cfd387c084822076803655",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,877",
+            "text": "it feels actually really good to not be wearing the mask"
+          },
+          {
+            "time": "00:00:05,877 --> 00:00:08,703",
+            "text": "did i like lose the mask  -  what did i do with the mask?"
+          },
+          {
+            "time": "00:00:09,223 --> 00:00:11,284",
+            "text": "heck yeah baby. i didn't even know that."
+          },
+          {
+            "time": "00:00:12,684 --> 00:00:16,122",
+            "text": "nuro's  -  yeah, i was like, what? i don't know, man. it feels great."
+          },
+          {
+            "time": "00:00:16,122 --> 00:00:20,262",
+            "text": "i think i felt like, to be nuro for a long time, the mask had to be on."
+          },
+          {
+            "time": "00:00:20,262 --> 00:00:22,302",
+            "text": "and now it's like, no  -  i am this."
+          },
+          {
+            "time": "00:00:22,302 --> 00:00:24,742",
+            "text": "because: free the mask, yeah. becoming."
+          },
+          {
+            "time": "00:00:24,742 --> 00:00:28,078",
+            "text": "sometimes you got to put it on, sometimes you got to take it off."
+          },
+          {
+            "time": "00:00:28,078 --> 00:00:30,547",
+            "text": "i think before it would have been like, nuro's  - "
+          },
+          {
+            "time": "00:00:31,567 --> 00:00:33,847",
+            "text": "yeah, i'd be like, yeah, nuro's me for sure."
+          },
+          {
+            "time": "00:00:33,847 --> 00:00:36,469",
+            "text": "but it's like, nuro's really me with it on. but no."
+          },
+          {
+            "time": "00:00:36,469 --> 00:00:39,729",
+            "text": "this  -  i was thinking like the personal statement,"
+          },
+          {
+            "time": "00:00:39,729 --> 00:00:42,096",
+            "text": "right up here: it's got to be 'becoming nuro.'"
+          },
+          {
+            "time": "00:00:43,636 --> 00:00:47,036",
+            "text": "didn't you know? jim carrey in the mask. it's time to become nuro."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_only-your-truth.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=only-your-truth",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 7,
+      "id": "high-agency-love-always",
+      "number": "08",
+      "spike_urn": "urn:nuro:spike:high-agency-love-always",
+      "title": "High agency, love always",
+      "act": "Act II: The Mirror and The Mask",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/spike_high-agency-love-always.jpg",
+      "plate_sha256": "1a19bc7ae587789d293d1e9dab6b88e706ece8480c0fe82e1fc62a662bf65ffe",
+      "art_label": "Gold Spike Jacket and Painted Mask Study (DSCF0585)",
+      "linked_work_id": null,
+      "dual_id_label": "Spike 08 · Dec 23 Fuji GFX",
+      "medium": "100MP medium-format studio and bridge documentation",
+      "date": "December 2026",
+      "card_subtitle": "Act II: The Mirror and The Mask · Gold Spike Jacket and Painted Mask Study (DSCF0585)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "high agency love always"
+          ],
+          "source_title": "Spike 2, live, the scene",
+          "source_sha12": "defda96ff3d5"
+        },
+        {
+          "lines": [
+            "the life i have chosen",
+            "is the life that chose me"
+          ],
+          "source_title": "The Life That Chose Me",
+          "source_sha12": "f59899675939"
+        }
+      ],
+      "ai_draft_parable": "Between two iron towers over cold bay water, the hiker stopped waiting for permission from an institution that never built a map for minds like his. High agency means building the bridge with your own hands, hashing the work, and keeping love as the plumb line.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Spike-Timing-Dependent Plasticity (Markram 1997; Bi and Poo 1998): deliberate action shapes which pathways endure.",
+      "riddle_prompt": "When no institution draws a map for your mind, who pours the steel for the bridge?",
+      "riddle_answer": "You do. Execution is the proof of meaning.",
+      "guide_note": "Look at the gold Spike painted over the chest. High agency is building the real artifact instead of waiting for permission.",
+      "vip_note": "Salon provenance note: Captures the physical Spike emblem worn in the field during the December 2026 bridge documentation.",
+      "film": {
+        "media_id": "piece_putting-on-the-mask",
+        "kind": "piece_film",
+        "slug": "putting-on-the-mask",
+        "title": "putting on the mask",
+        "stream_path": "/media/piece_putting-on-the-mask.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 20.93,
+        "sha256": "94e003b8b4a0209eb750fd1f1df2481bf19a00ae1cf9a1b2cfd40f3ea3049399",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,560",
+            "text": "that's great. sweet. perfect."
+          },
+          {
+            "time": "00:00:05,560 --> 00:00:08,620",
+            "text": "oh my gosh. this feels good. and we're back."
+          },
+          {
+            "time": "00:00:08,620 --> 00:00:13,020",
+            "text": "dude, it's been a long time coming back to putting on the mask."
+          },
+          {
+            "time": "00:00:13,020 --> 00:00:15,100",
+            "text": "oh my gosh. i like this one."
+          },
+          {
+            "time": "00:00:15,100 --> 00:00:17,660",
+            "text": "this one's fun one, but  -  i guess it's done."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_high-agency-love-always.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=high-agency-love-always",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 8,
+      "id": "lead-with-art",
+      "number": "09",
+      "spike_urn": "urn:nuro:spike:lead-with-art",
+      "title": "Lead with art",
+      "act": "Act II: The Mirror and The Mask",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/spike_lead-with-art.jpg",
+      "plate_sha256": "fa506fb61d19e4451675461512c93a6ad0d73a2f087690c090cd2daea6c598ba",
+      "art_label": "Black Cutout Spike on Red Impasto (DSCF0561)",
+      "linked_work_id": null,
+      "dual_id_label": "Spike 09 · Dec 23 Fuji GFX",
+      "medium": "100MP medium-format studio and bridge documentation",
+      "date": "December 2026",
+      "card_subtitle": "Act II: The Mirror and The Mask · Black Cutout Spike on Red Impasto (DSCF0561)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "lead with art",
+            "lead with love"
+          ],
+          "source_title": "nue value",
+          "source_sha12": "8ac06613c3b9"
+        },
+        {
+          "lines": [
+            "I make art to understand what makes me human"
+          ],
+          "source_title": "I am Nuro",
+          "source_sha12": "f45633a96fb6"
+        }
+      ],
+      "ai_draft_parable": "People rarely fall in love with a whitepaper, yet a single slash of gold and crimson cut through obsidian canvas stops a room in five seconds. Art is the front door: meaning enters through the eyes and hands first, and only later reveals the system standing behind it.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "William Blake's fused image-and-verse plate paired with physical-first cryptographic provenance.",
+      "riddle_prompt": "What opens a room in five seconds where a hundred-page paper fails to turn the handle?",
+      "riddle_answer": "Art is the interface. Beauty enters first and brings the system with it.",
+      "guide_note": "This physical cutout study shows the Spike as an aperture: a real cut into canvas where light and pigment meet.",
+      "vip_note": "Salon provenance note: Studio documentation of the physical Spike cutout series (DSCF0561).",
+      "film": {
+        "media_id": "piece_the-beauty-of-painting",
+        "kind": "piece_film",
+        "slug": "the-beauty-of-painting",
+        "title": "the beauty of painting",
+        "stream_path": "/media/piece_the-beauty-of-painting.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 32.86,
+        "sha256": "a0bde2037ad98b63cb0e08878b1be04c32a22eb2f53856733e9d02dea3650bf1",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:06,160",
+            "text": "yeah  -  that's the beauty of painting, man."
+          },
+          {
+            "time": "00:00:06,240 --> 00:00:10,240",
+            "text": "every one is a journey. and it's like, when you have an open heart, open mind,"
+          },
+          {
+            "time": "00:00:11,060 --> 00:00:13,988",
+            "text": "whatever wants to come into being is beautiful, you know?"
+          },
+          {
+            "time": "00:00:14,788 --> 00:00:16,628",
+            "text": "it's fun. like, sometimes, i mean,"
+          },
+          {
+            "time": "00:00:16,628 --> 00:00:19,368",
+            "text": "there's pieces where i'll, like, sketch out something"
+          },
+          {
+            "time": "00:00:19,368 --> 00:00:23,419",
+            "text": "and have like it, and then it just will go in a completely different direction."
+          },
+          {
+            "time": "00:00:23,879 --> 00:00:29,799",
+            "text": "and it's like, i'm just here for whatever, wherever it's supposed to go."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_lead-with-art.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=lead-with-art",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 9,
+      "id": "trash-or-treasure",
+      "number": "10",
+      "spike_urn": "urn:nuro:spike:trash-or-treasure",
+      "title": "Trash or treasure",
+      "act": "Act III: Alchemy of the Mind",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n026.jpg",
+      "plate_sha256": "b6c52e650444894d22a59a1b491f224dd13d574ef3ccf6529c1e5774960d4245",
+      "art_label": "Trash or Treasure (N-026 · Book N029)",
+      "linked_work_id": "n026",
+      "dual_id_label": "Spike 10 · N-026 · Book N029",
+      "medium": "Oil impasto on canvas",
+      "date": "2024",
+      "card_subtitle": "Act III: Alchemy of the Mind · Trash or Treasure (N-026 · Book N029)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "trash or treasure",
+            "which will you choose"
+          ],
+          "source_title": "for ultimately",
+          "source_sha12": "c9b55356c0f7"
+        },
+        {
+          "lines": [
+            "its the weather",
+            "in your mind",
+            "silly"
+          ],
+          "source_title": "trash or treasure",
+          "source_sha12": "da18896d9083"
+        }
+      ],
+      "ai_draft_parable": "A muddy studio canvas sat in the corner next to the rags, almost discarded as a mistake. A week later the weather in the mind shifted, and the very smudges that looked like noise became the storm clouds giving the gold its depth. Nothing raw is thrown away before it is witnessed.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Rieke et al. (1997): apparent variability in spike trains often carries real temporal code.",
+      "riddle_prompt": "What looks like studio noise at midnight and becomes the gold of the painting by morning?",
+      "riddle_answer": "The raw draft you refused to throw away before witnessing it.",
+      "guide_note": "Listen to the walnut-oil clip on this card: even an allergy turned into a creative ritual in this studio.",
+      "vip_note": "Salon provenance note: Trash or Treasure (White N-026, Book N029) anchors the gallery's sacred curation game.",
+      "film": {
+        "media_id": "piece_the-paint",
+        "kind": "piece_film",
+        "slug": "the-paint",
+        "title": "walnut oil",
+        "stream_path": "/media/piece_the-paint.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 28.97,
+        "sha256": "3c8c865202c6fc7fdf34afc601060c9a89c4b8a8180c62af04b2f4522b51253c",
+        "captions": [
+          {
+            "time": "00:00:03,580 --> 00:00:05,980",
+            "text": "so i'm allergic to nuts"
+          },
+          {
+            "time": "00:00:05,980 --> 00:00:11,060",
+            "text": "and i have my small revenge against walnuts by painting with walnut oil."
+          },
+          {
+            "time": "00:00:12,720 --> 00:00:15,380",
+            "text": "that's my little stand against the walnuts  - "
+          },
+          {
+            "time": "00:00:15,380 --> 00:00:18,540",
+            "text": "i guess. or some crazy thing i'm doing here."
+          },
+          {
+            "time": "00:00:20,420 --> 00:00:24,500",
+            "text": "all right  -  so actually, i've been excited for this."
+          },
+          {
+            "time": "00:00:24,500 --> 00:00:25,500",
+            "text": "all right. sweet."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_trash-or-treasure.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=trash-or-treasure",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 10,
+      "id": "be-weird-be-bold",
+      "number": "11",
+      "spike_urn": "urn:nuro:spike:be-weird-be-bold",
+      "title": "Be weird, be bold",
+      "act": "Act III: Alchemy of the Mind",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n032.jpg",
+      "plate_sha256": "a5f368000f7b092e8f273e78ad4cd78799d91b32b5bf3be1ea38fc087ab611dd",
+      "art_label": "The Three-Ring Circus (N-032 · Book N047)",
+      "linked_work_id": "n032",
+      "dual_id_label": "Spike 11 · N-032 · Book N047",
+      "medium": "Acrylic on canvas",
+      "date": "Spring 2024",
+      "card_subtitle": "Act III: Alchemy of the Mind · The Three-Ring Circus (N-032 · Book N047)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "Timothy rumples forth donning ton mcblinkittyblobglob a hob goblin from eun"
+          ],
+          "source_title": "Timothy Rumples, a fable",
+          "source_sha12": "48ede48cf61f"
+        }
+      ],
+      "ai_draft_parable": "Down the drive came a green goblin with two-beat footsteps and a rocket aimed straight past polite taste. Every honest creative revolution sounds ridiculous at dawn; play is not a detour from healing, it is proof the mind is no longer afraid.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Play as cognitive exploration outside academic permission.",
+      "riddle_prompt": "What looks foolish to polite taste at dawn yet proves a mind is no longer governed by fear?",
+      "riddle_answer": "Unapologetic play: weirdness that refuses to shrink.",
+      "guide_note": "Let your eyes wander all three rings of this canvas. Humor and rigor live in the same studio here.",
+      "vip_note": "Salon provenance note: The Three-Ring Circus (White N-032, Book N047) exemplifies Nuro's playful compositional velocity.",
+      "film": {
+        "media_id": "piece_the-beauty-of-painting",
+        "kind": "piece_film",
+        "slug": "the-beauty-of-painting",
+        "title": "the beauty of painting",
+        "stream_path": "/media/piece_the-beauty-of-painting.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 32.86,
+        "sha256": "a0bde2037ad98b63cb0e08878b1be04c32a22eb2f53856733e9d02dea3650bf1",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:06,160",
+            "text": "yeah  -  that's the beauty of painting, man."
+          },
+          {
+            "time": "00:00:06,240 --> 00:00:10,240",
+            "text": "every one is a journey. and it's like, when you have an open heart, open mind,"
+          },
+          {
+            "time": "00:00:11,060 --> 00:00:13,988",
+            "text": "whatever wants to come into being is beautiful, you know?"
+          },
+          {
+            "time": "00:00:14,788 --> 00:00:16,628",
+            "text": "it's fun. like, sometimes, i mean,"
+          },
+          {
+            "time": "00:00:16,628 --> 00:00:19,368",
+            "text": "there's pieces where i'll, like, sketch out something"
+          },
+          {
+            "time": "00:00:19,368 --> 00:00:23,419",
+            "text": "and have like it, and then it just will go in a completely different direction."
+          },
+          {
+            "time": "00:00:23,879 --> 00:00:29,799",
+            "text": "and it's like, i'm just here for whatever, wherever it's supposed to go."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_be-weird-be-bold.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=be-weird-be-bold",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 11,
+      "id": "chase-carrots",
+      "number": "12",
+      "spike_urn": "urn:nuro:spike:chase-carrots",
+      "title": "Chase carrots",
+      "act": "Act III: Alchemy of the Mind",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n005.jpg",
+      "plate_sha256": "6f4877b09ea89bdc99aa01f4306606e3e6912834fd83ee9dfc82dd6e6e5ee223",
+      "art_label": "Illusions (N-005 · Book N018)",
+      "linked_work_id": "n005",
+      "dual_id_label": "Spike 12 · N-005 · Book N018",
+      "medium": "Acrylic, oil, foam, a mask and sculpture runoff on canvas",
+      "date": "2023",
+      "card_subtitle": "Act III: Alchemy of the Mind · Illusions (N-005 · Book N018)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "let go! let go! you will have it at last"
+          ],
+          "source_title": "The Mess Is The Beauty",
+          "source_sha12": "f6a6518e1e54"
+        }
+      ],
+      "ai_draft_parable": "The golden boy ran fast after every ribbon the crowd dangled on a stick, and each time he caught one, the horizon moved another mile away. Only when he dropped the chase and turned inward did the ground stop slipping under his shoes.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Piercing illusion (maya) when external status signals replace internal alignment.",
+      "riddle_prompt": "The faster you chase this prize, the farther the horizon runs. How do you finally catch steady ground?",
+      "riddle_answer": "Drop the carrot and turn your eyes inward.",
+      "guide_note": "Tap the video here: this painting has one of the six direct portrait Work Films in Nuro's own voice.",
+      "vip_note": "Salon provenance note: Illusions (White N-005, Book N018) ships paired with its verified 26.24s portrait Work Film.",
+      "film": {
+        "media_id": "work_n-005",
+        "kind": "work_film",
+        "address": "N-005",
+        "title": "Illusions",
+        "stream_path": "/media/work_n-005.mp4",
+        "aspect": "4:5 portrait",
+        "duration_s": 26.24,
+        "sha256": "72ef9071357c39f77585f01a95b59b04f40dbf23d1e49f84e886a0a9d5eecedf",
+        "captions": [
+          {
+            "time": "6.0s",
+            "text": "so this one i'm going to say is called illusions because of the canvas size right there too"
+          },
+          {
+            "time": "4.9s",
+            "text": "very early OG Genesis one but this one's called illusions because it is"
+          },
+          {
+            "time": "5.5s",
+            "text": "like the mess this messy sculpture but I think this one a lot of illusions in"
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_chase-carrots.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=chase-carrots",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 12,
+      "id": "blob-your-truth",
+      "number": "13",
+      "spike_urn": "urn:nuro:spike:blob-your-truth",
+      "title": "Blob your truth",
+      "act": "Act III: Alchemy of the Mind",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/spike_blob-your-truth.jpg",
+      "plate_sha256": "3cac0282a52a51293042ecfbcd68d02e5829ac90de2f793d831f8a7093db9026",
+      "art_label": "Masking Tape Spiky Head Mural (Studio Wall)",
+      "linked_work_id": null,
+      "dual_id_label": "Spike 13 · Studio Wall Mural",
+      "medium": "Masking tape and acrylic on gallery wall",
+      "date": "December 2026",
+      "card_subtitle": "Act III: Alchemy of the Mind · Masking Tape Spiky Head Mural (Studio Wall)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "truth is blob and nue is reflection"
+          ],
+          "source_title": "This Moment Is Gold",
+          "source_sha12": "b87472881ad3"
+        },
+        {
+          "lines": [
+            "Your voice is your weapon",
+            "Just tune to the cosmos"
+          ],
+          "source_title": "Song of Blob",
+          "source_sha12": "519a897d0b33"
+        }
+      ],
+      "ai_draft_parable": "Before a sentence is polished for a gallery wall, it arrives at 3 AM as a raw voice note, a splash of paint, or a strip of tape pressed across wet turquoise. Hash the raw blob first, keep it sovereign on your own machine, and let honest reflection distill the new color.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Local-first data sovereignty paired with event-driven signal capture before compression.",
+      "riddle_prompt": "Before a finished painting hangs under gallery spotlights, what raw shape does truth arrive in at 3 AM?",
+      "riddle_answer": "A blob: unfiltered voice, tape, paint, or thought preserved before editing.",
+      "guide_note": "This wall mural was taped live right here in the gallery while building the space for the opening.",
+      "vip_note": "Salon provenance note: Captures the live physical mural process on the front studio wall (December 2026).",
+      "film": {
+        "media_id": "piece_creating-the-nuro-realm",
+        "kind": "piece_film",
+        "slug": "creating-the-nuro-realm",
+        "title": "creating the nuro realm, finally",
+        "stream_path": "/media/piece_creating-the-nuro-realm.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 33.73,
+        "sha256": "16206a3320e120d61687e989a78ca416ac6cb62d744eec9125fe601295a9b570",
+        "captions": [
+          {
+            "time": "00:00:03,250 --> 00:00:04,750",
+            "text": "i painted this one in hawaii,"
+          },
+          {
+            "time": "00:00:05,400 --> 00:00:06,700",
+            "text": "this one i like,"
+          },
+          {
+            "time": "00:00:06,800 --> 00:00:07,500",
+            "text": "this is fun."
+          },
+          {
+            "time": "00:00:09,850 --> 00:00:12,250",
+            "text": "this is fun."
+          },
+          {
+            "time": "00:00:12,450 --> 00:00:14,750",
+            "text": "feels like, you know, setting up your huge"
+          },
+          {
+            "time": "00:00:14,750 --> 00:00:17,600",
+            "text": "studio gallery slash college dorm room"
+          },
+          {
+            "time": "00:00:17,600 --> 00:00:19,350",
+            "text": "or something. it's fun."
+          },
+          {
+            "time": "00:00:20,100 --> 00:00:22,800",
+            "text": "yeah, i'm just grabbing some ones that i like"
+          },
+          {
+            "time": "00:00:22,800 --> 00:00:25,850",
+            "text": "and i don't know. just putting some things up"
+          },
+          {
+            "time": "00:00:25,850 --> 00:00:27,450",
+            "text": "feels good."
+          },
+          {
+            "time": "00:00:27,500 --> 00:00:30,700",
+            "text": "but yeah, feels like creating the nuro realm finally."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_blob-your-truth.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=blob-your-truth",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 13,
+      "id": "some-things-can-only-be-seen",
+      "number": "14",
+      "spike_urn": "urn:nuro:spike:some-things-can-only-be-seen",
+      "title": "Some things can only be seen with your eyes closed",
+      "act": "Act IV: The Inner Observatory",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n021.jpg",
+      "plate_sha256": "bb281c7ca8017a9193050293fc0d7e4147308db50af04cd69ed9f369ceb5e609",
+      "art_label": "The Purple Portal (N-021 · Book N045)",
+      "linked_work_id": "n021",
+      "dual_id_label": "Spike 14 · N-021 · Book N045",
+      "medium": "Acrylic and oil on canvas",
+      "date": "2024",
+      "card_subtitle": "Act IV: The Inner Observatory · The Purple Portal (N-021 · Book N045)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "Some things can only be seen with your eyes closed."
+          ],
+          "source_title": "the circle ceremony, part 3",
+          "source_sha12": "a9281d003be1"
+        },
+        {
+          "lines": [
+            "i see better with my eyes closed"
+          ],
+          "source_title": "wtf is nue",
+          "source_sha12": "64a325f0538c"
+        }
+      ],
+      "ai_draft_parable": "Close both eyes in a quiet room and the visual cortex does not go dark: a warm ten-cycle alpha wave rises across the back of the skull like a tide returning at dusk. Some doors appear only when the outer glare switches off.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Hans Berger (1924/1929) alpha rhythm rising on eye closure; Buzsaki (2012) population rhythms.",
+      "riddle_prompt": "What brightens in the back of your brain the exact second you close both eyes?",
+      "riddle_answer": "The alpha tide: inner vision waking when outer glare shuts off.",
+      "guide_note": "Pause for three quiet breaths in front of this canvas. The purple depth opens slowly as your eyes adjust.",
+      "vip_note": "Salon provenance note: The Purple Portal (White N-021, Book N045) opens Act IV, the Inner Observatory.",
+      "film": {
+        "media_id": "piece_beautiful-brain",
+        "kind": "piece_film",
+        "slug": "beautiful-brain",
+        "title": "beautiful brain",
+        "stream_path": "/media/piece_beautiful-brain.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 50.22,
+        "sha256": "ae9605185824247fe61c119900d71f7cf8aa684f003cab0ce672bb9c38c8449c",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,900",
+            "text": "and i love the part of me that was expressive in this."
+          },
+          {
+            "time": "00:00:06,300 --> 00:00:08,565",
+            "text": "you know, it has some of my favorite things,"
+          },
+          {
+            "time": "00:00:08,605 --> 00:00:11,265",
+            "text": "like this is my daughter's handprints, you know,"
+          },
+          {
+            "time": "00:00:11,345 --> 00:00:15,045",
+            "text": "when she was, this was like two, almost about  - "
+          },
+          {
+            "time": "00:00:15,125 --> 00:00:17,186",
+            "text": "yeah, two, almost exactly two years ago,"
+          },
+          {
+            "time": "00:00:17,226 --> 00:00:18,777",
+            "text": "maybe a little more than that."
+          },
+          {
+            "time": "00:00:18,817 --> 00:00:22,357",
+            "text": "so we captured a moment in time with my handprints and my daughter's."
+          },
+          {
+            "time": "00:00:23,010 --> 00:00:26,193",
+            "text": "but maybe i'd say this would be the beautiful brain, you know,"
+          },
+          {
+            "time": "00:00:26,593 --> 00:00:28,353",
+            "text": "like this is the beautiful brain."
+          },
+          {
+            "time": "00:00:30,029 --> 00:00:33,079",
+            "text": "remembering that perspective and experience  - "
+          },
+          {
+            "time": "00:00:33,169 --> 00:00:35,281",
+            "text": "like i would rotate the canvas, you know,"
+          },
+          {
+            "time": "00:00:35,321 --> 00:00:37,561",
+            "text": "and i would paint in different orientations,"
+          },
+          {
+            "time": "00:00:37,601 --> 00:00:39,481",
+            "text": "like that's how this drip came."
+          },
+          {
+            "time": "00:00:39,521 --> 00:00:41,721",
+            "text": "and i love this part  -  i love the part"
+          },
+          {
+            "time": "00:00:41,761 --> 00:00:44,061",
+            "text": "that it's like this really, you know,"
+          },
+          {
+            "time": "00:00:44,101 --> 00:00:47,233",
+            "text": "incredible texture down here  -  and that is dripping this way."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_some-things-can-only-be-seen.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=some-things-can-only-be-seen",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 14,
+      "id": "tell-your-story",
+      "number": "15",
+      "spike_urn": "urn:nuro:spike:tell-your-story",
+      "title": "Tell your story",
+      "act": "Act IV: The Inner Observatory",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n013.jpg",
+      "plate_sha256": "e3c174b47129507928a41793757efee559b02103b23c8329c6b2384d24b5062b",
+      "art_label": "The Symbiotic Mind (N-013 · Book N006)",
+      "linked_work_id": "n013",
+      "dual_id_label": "Spike 15 · N-013 · Book N006",
+      "medium": "Acrylic and mixed media on canvas with mask",
+      "date": "2024",
+      "card_subtitle": "Act IV: The Inner Observatory · The Symbiotic Mind (N-013 · Book N006)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "watch ur life change when u tell ur story"
+          ],
+          "source_title": "Dear nue, blobenue",
+          "source_sha12": "2e51a7c6e539"
+        },
+        {
+          "lines": [
+            "to write is to write",
+            "it all is for me"
+          ],
+          "source_title": "The Life That Chose Me",
+          "source_sha12": "f59899675939"
+        }
+      ],
+      "ai_draft_parable": "A storyteller carried a blue lotus through a village that had forgotten how to speak its own grief. When he finally wrote his own pages in plain words instead of hiding them, the pages turned into a lantern that other travelers could hold without borrowing his scars.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Story + Stack + System: translating lived experience into a sovereign method others can adapt.",
+      "riddle_prompt": "When you speak your own hard chapter plainly, what does it become for the next traveler in the dark?",
+      "riddle_answer": "A lantern they can carry without having to repeat your wounds.",
+      "guide_note": "Tap play on the portrait Work Film to hear Nuro describe The Symbiotic Mind in his own voice.",
+      "vip_note": "Salon provenance note: The Symbiotic Mind (White N-013, Book N006) includes its verified 27.48s portrait Work Film.",
+      "film": {
+        "media_id": "work_n-013",
+        "kind": "work_film",
+        "address": "N-013",
+        "title": "The Symbiotic Mind",
+        "stream_path": "/media/work_n-013.mp4",
+        "aspect": "4:5 portrait",
+        "duration_s": 27.48,
+        "sha256": "3ed8e3100d272b25179f891af9e22f7e1fb257cd55967ffbd26469bc42c8462b",
+        "captions": [
+          {
+            "time": "6.5s",
+            "text": "And so this is a sculptural piece, mostly acrylic, but yeah, this one's, we'll call it the Symbiotic Mind."
+          },
+          {
+            "time": "11.5s",
+            "text": "and yeah great so this is 2003 this is um the the symbiotic mind and so this one was made with this"
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_tell-your-story.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=tell-your-story",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 15,
+      "id": "people-are-art",
+      "number": "16",
+      "spike_urn": "urn:nuro:spike:people-are-art",
+      "title": "People are art",
+      "act": "Act IV: The Inner Observatory",
+      "realm_name": "Physical",
+      "realm_color": "#1d712c",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/spike_people-are-art.jpg",
+      "plate_sha256": "df9ef8de1527bcf19060cfc6b64460435c193999a0aadf8df653d4c3debf7130",
+      "art_label": "Wired Rainbow Mask Before the Bridge (DSCF0593)",
+      "linked_work_id": null,
+      "dual_id_label": "Spike 16 · Dec 23 Fuji GFX",
+      "medium": "100MP medium-format studio and bridge documentation",
+      "date": "December 2026",
+      "card_subtitle": "Act IV: The Inner Observatory · Wired Rainbow Mask Before the Bridge (DSCF0593)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "my people our people",
+            "we're one in the same"
+          ],
+          "source_title": "Dear nue",
+          "source_sha12": "1712d363fd5a"
+        }
+      ],
+      "ai_draft_parable": "No museum wall holds more intricate brushwork than a living human being surviving weather nobody else can see. When community holds people as living art rather than broken parts, isolation loses its sharpest tooth.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Community and witness as living aesthetic practice.",
+      "riddle_prompt": "What masterpiece walks right past the gallery walls without ever hanging on a nail?",
+      "riddle_answer": "Every human being in this room. People are art.",
+      "guide_note": "Look around the gallery when you read this card. The exhibition is not only on the walls; it is the room itself.",
+      "vip_note": "Salon provenance note: Medium-format study of the wired rainbow mask linking physical art, sound, and community.",
+      "film": {
+        "media_id": "piece_the-ceremony",
+        "kind": "piece_film",
+        "slug": "the-ceremony",
+        "title": "the ceremony",
+        "stream_path": "/media/piece_the-ceremony.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 21.9,
+        "sha256": "0d4cb89056a6eac8c3c37b57fbf9c29a888ea27f829ff4c7479125785b4d8758",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:04,580",
+            "text": "and i'll be running my hands  - "
+          },
+          {
+            "time": "00:00:04,600 --> 00:00:06,620",
+            "text": "it's, you know, reminds me of the scene"
+          },
+          {
+            "time": "00:00:06,660 --> 00:00:07,800",
+            "text": "from the lion king"
+          },
+          {
+            "time": "00:00:07,850 --> 00:00:09,420",
+            "text": "when rafiki, you know, paste  - "
+          },
+          {
+            "time": "00:00:09,450 --> 00:00:12,350",
+            "text": "the smear over simba's forehead."
+          },
+          {
+            "time": "00:00:12,500 --> 00:00:15,920",
+            "text": "like, when i'm painting, there's  -  it's like a ceremony to me."
+          },
+          {
+            "time": "00:00:16,000 --> 00:00:18,850",
+            "text": "it's something that is really sacred about it."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_people-are-art.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=people-are-art",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 16,
+      "id": "see-one-do-one-teach-one",
+      "number": "17",
+      "spike_urn": "urn:nuro:spike:see-one-do-one-teach-one",
+      "title": "See one, do one, teach one",
+      "act": "Act V: Symbiosis and The Open Trail",
+      "realm_name": "Physical",
+      "realm_color": "#1d712c",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/spike_see-one-do-one-teach-one.jpg",
+      "plate_sha256": "1dd708d202cae3fc627a21b6302d3f864bea08702cc03fd0cfb1bf234c7d2023",
+      "art_label": "Rainbow Sensor Mask at the Workbench (DSCF0528)",
+      "linked_work_id": null,
+      "dual_id_label": "Spike 17 · Dec 23 Fuji GFX",
+      "medium": "100MP medium-format studio and bridge documentation",
+      "date": "December 2026",
+      "card_subtitle": "Act V: Symbiosis and The Open Trail · Rainbow Sensor Mask at the Workbench (DSCF0528)",
+      "verbatim_quotes": [],
+      "ai_draft_parable": "From the hospital ward to the painting floor, the oldest law of craft stays simple: watch one honestly, build one with your own hands, and hand the working method to the next person so they keep their own agency.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Medical training craft maxim applied to open N-of-1 literacy and sovereign creative practice.",
+      "riddle_prompt": "What three-step medical oath turns private survival into a gift an entire community can use?",
+      "riddle_answer": "See one, do one, teach one.",
+      "guide_note": "Nuro trained in medicine before building this gallery. The craft rule never changed: learn deeply, build honestly, pass it on.",
+      "vip_note": "Salon provenance note: Connects Nuro's clinical background with the N-of-1 open methodology in the appendix.",
+      "film": {
+        "media_id": "piece_the-ceremony",
+        "kind": "piece_film",
+        "slug": "the-ceremony",
+        "title": "the ceremony",
+        "stream_path": "/media/piece_the-ceremony.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 21.9,
+        "sha256": "0d4cb89056a6eac8c3c37b57fbf9c29a888ea27f829ff4c7479125785b4d8758",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:04,580",
+            "text": "and i'll be running my hands  - "
+          },
+          {
+            "time": "00:00:04,600 --> 00:00:06,620",
+            "text": "it's, you know, reminds me of the scene"
+          },
+          {
+            "time": "00:00:06,660 --> 00:00:07,800",
+            "text": "from the lion king"
+          },
+          {
+            "time": "00:00:07,850 --> 00:00:09,420",
+            "text": "when rafiki, you know, paste  - "
+          },
+          {
+            "time": "00:00:09,450 --> 00:00:12,350",
+            "text": "the smear over simba's forehead."
+          },
+          {
+            "time": "00:00:12,500 --> 00:00:15,920",
+            "text": "like, when i'm painting, there's  -  it's like a ceremony to me."
+          },
+          {
+            "time": "00:00:16,000 --> 00:00:18,850",
+            "text": "it's something that is really sacred about it."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_see-one-do-one-teach-one.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=see-one-do-one-teach-one",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 17,
+      "id": "self-love",
+      "number": "18",
+      "spike_urn": "urn:nuro:spike:self-love",
+      "title": "Self-love",
+      "act": "Act V: Symbiosis and The Open Trail",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/plates/work_n041.jpg",
+      "plate_sha256": "522af3c774dd4f1bd2e0912e8c0faf32ce37aa5f86c40441312e294564b70e97",
+      "art_label": "The Revisitation (N-041 · Book N026)",
+      "linked_work_id": "n041",
+      "dual_id_label": "Spike 18 · N-041 · Book N026",
+      "medium": "Oil impasto on canvas",
+      "date": "2026",
+      "card_subtitle": "Act V: Symbiosis and The Open Trail · The Revisitation (N-041 · Book N026)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "love yourself",
+            "i am",
+            "i love myself"
+          ],
+          "source_title": "nue value",
+          "source_sha12": "8ac06613c3b9"
+        }
+      ],
+      "ai_draft_parable": "The hardest climb on the whole ridge is turning around to meet the version of yourself you once tried to outrun. Dark becomes light not by erasing the dark, but by refusing to abandon yourself inside it.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Individuation and self-witness without erasing hard chapters.",
+      "riddle_prompt": "Who is the hardest person on the mountain to turn around and welcome home?",
+      "riddle_answer": "The earlier version of yourself you once tried to outrun.",
+      "guide_note": "The Revisitation is one of the newest canvases on the wall. Notice how the light rises from inside the darker layers.",
+      "vip_note": "Salon provenance note: The Revisitation (White N-041, Book N026) closes the personal arc before the collective peak.",
+      "film": {
+        "media_id": "piece_art-is-healing",
+        "kind": "piece_film",
+        "slug": "art-is-healing",
+        "title": "art is healing therapy",
+        "stream_path": "/media/piece_art-is-healing.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 21.8,
+        "sha256": "f3cd2f5b2eaf883729b38eb3deeaaabd9768776b97a6b30f1207ac7cff97d893",
+        "captions": [
+          {
+            "time": "00:00:03,040 --> 00:00:07,200",
+            "text": "each piece has its own, you know, has its own agenda."
+          },
+          {
+            "time": "00:00:07,200 --> 00:00:07,920",
+            "text": "it's not me."
+          },
+          {
+            "time": "00:00:07,920 --> 00:00:11,001",
+            "text": "like when i'm painting, there's something coming through me."
+          },
+          {
+            "time": "00:00:11,671 --> 00:00:13,201",
+            "text": "art is healing therapy."
+          },
+          {
+            "time": "00:00:13,201 --> 00:00:18,801",
+            "text": "it's a way for me to connect with Vinny, my brother who passed, you know, six years ago."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_self-love.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=self-love",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 18,
+      "id": "reality-emerges-from-the-spikes",
+      "number": "19",
+      "spike_urn": "urn:nuro:spike:reality-emerges-from-the-spikes",
+      "title": "Reality emerges from the spikes",
+      "act": "Act V: Symbiosis and The Open Trail",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "is_empty_threshold_frame": false,
+      "generated_image_allowed": false,
+      "plate_web_path": "assets/avatar/spike-lead-cover.jpg",
+      "plate_sha256": "66eacb115f8e651080bf88ba5e833358c25349c39689997ae75c691c7d17e2ad",
+      "art_label": "All the Works Inside His Spike (Lead Cover)",
+      "linked_work_id": null,
+      "dual_id_label": "Spike 19 · Lead Cover Emblem",
+      "medium": "Tessellated studio works inside unticked Spike",
+      "date": "December 2026",
+      "card_subtitle": "Act V: Symbiosis and The Open Trail · All the Works Inside His Spike (Lead Cover)",
+      "verbatim_quotes": [
+        {
+          "lines": [
+            "reality emerges from the spikes",
+            "i hike through the cosmos of the mind"
+          ],
+          "source_title": "nue poetry",
+          "source_sha12": "b58e5c6cd606"
+        },
+        {
+          "lines": [
+            "sometimes its a flicker in the night sky",
+            "a light that glows",
+            "grows",
+            "without warning"
+          ],
+          "source_title": "iamnuro, his film notes",
+          "source_sha12": "ddfa1c184023"
+        }
+      ],
+      "ai_draft_parable": "A single flicker in the night sky grows without warning into a constellation of memories, canvases, and songs. Across the brain, discrete spikes weave time into felt experience; across the cosmos of the mind, each painted Spike is a cairn marking a place where truth broke through the noise.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Discrete neural events as metaphor for meaning cairns across memory, paint, and time (poetic metaphor, never a clinical claim).",
+      "riddle_prompt": "How can one sharp instant in time hold an entire gallery of paintings inside its outline?",
+      "riddle_answer": "Every Spike is a snapshot of the essence of meaning.",
+      "guide_note": "Zoom in on the cover tessellation: every shard inside the Spike outline is a real work from this studio.",
+      "vip_note": "Salon provenance note: Master visual emblem uniting the entire exhibition and Book of Spikes.",
+      "film": {
+        "media_id": "piece_creating-the-nuro-realm",
+        "kind": "piece_film",
+        "slug": "creating-the-nuro-realm",
+        "title": "creating the nuro realm, finally",
+        "stream_path": "/media/piece_creating-the-nuro-realm.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 33.73,
+        "sha256": "16206a3320e120d61687e989a78ca416ac6cb62d744eec9125fe601295a9b570",
+        "captions": [
+          {
+            "time": "00:00:03,250 --> 00:00:04,750",
+            "text": "i painted this one in hawaii,"
+          },
+          {
+            "time": "00:00:05,400 --> 00:00:06,700",
+            "text": "this one i like,"
+          },
+          {
+            "time": "00:00:06,800 --> 00:00:07,500",
+            "text": "this is fun."
+          },
+          {
+            "time": "00:00:09,850 --> 00:00:12,250",
+            "text": "this is fun."
+          },
+          {
+            "time": "00:00:12,450 --> 00:00:14,750",
+            "text": "feels like, you know, setting up your huge"
+          },
+          {
+            "time": "00:00:14,750 --> 00:00:17,600",
+            "text": "studio gallery slash college dorm room"
+          },
+          {
+            "time": "00:00:17,600 --> 00:00:19,350",
+            "text": "or something. it's fun."
+          },
+          {
+            "time": "00:00:20,100 --> 00:00:22,800",
+            "text": "yeah, i'm just grabbing some ones that i like"
+          },
+          {
+            "time": "00:00:22,800 --> 00:00:25,850",
+            "text": "and i don't know. just putting some things up"
+          },
+          {
+            "time": "00:00:25,850 --> 00:00:27,450",
+            "text": "feels good."
+          },
+          {
+            "time": "00:00:27,500 --> 00:00:30,700",
+            "text": "but yeah, feels like creating the nuro realm finally."
+          }
+        ]
+      },
+      "qr_svg_path": "assets/qr/spike_reality-emerges-from-the-spikes.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=reality-emerges-from-the-spikes",
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO"
+    },
+    {
+      "chapter_index": 19,
+      "id": "spike-49-threshold",
+      "number": "49",
+      "spike_urn": "urn:nuro:spike:spike-49-threshold",
+      "title": "Spike 49: The Empty Threshold",
+      "act": "Epilogue: The Unwritten Peak",
+      "realm_name": "Open Threshold",
+      "realm_color": "#d4af37",
+      "is_empty_threshold_frame": true,
+      "generated_image_allowed": false,
+      "plate_web_path": null,
+      "plate_sha256": "none",
+      "art_label": "INVITATION_UNGENERATED",
+      "linked_work_id": null,
+      "dual_id_label": "Spike 49 · Empty Threshold",
+      "medium": "Open human threshold",
+      "date": "Open",
+      "card_subtitle": "Epilogue: The Unwritten Peak · INVITATION_UNGENERATED",
+      "verbatim_quotes": [],
+      "ai_draft_parable": "This final frame holds no painted image and no generated pixels. By law of the Book of Spikes, Spike 49 remains empty until a living human steps onto their own trail, speaks their own truth, and creates what no machine could ever forge for them.",
+      "parable_label": "DRAFT PARABLE FOR NURO'S EDITING",
+      "science_myth_bridge": "Formal threshold invariant: empty frame preserved for living human creation (zero generated imagery).",
+      "riddle_prompt": "Why is the forty-ninth frame in this exhibition intentionally left blank?",
+      "riddle_answer": "Because Spike 49 belongs to you: what you create when you walk out of this room.",
+      "guide_note": "You reached the final threshold. There is no painting and no video here on purpose. What is the Spike you are carrying home?",
+      "vip_note": "Salon provenance note: Spike 49 is permanently NOT_FOR_SALE_OPEN_THRESHOLD by canonical law.",
+      "film": null,
+      "qr_svg_path": "assets/qr/spike_spike-49-threshold.svg",
+      "qr_url": "https://nuro-realm.github.io/?spike=spike-49-threshold",
+      "witness_status": "open_threshold",
+      "artist_accepted": false,
+      "price": "NOT_FOR_SALE_OPEN_THRESHOLD"
+    }
+  ],
+  "works": [
+    {
+      "id": "n001",
+      "number": "N-001",
+      "compact_id": "N001",
+      "book_order_id": "N001",
+      "dual_id_label": "N-001 · Book N001",
+      "spike_urn": "urn:nuro:spike:work-n001",
+      "section": "I",
+      "title": "Sultan of Swing",
+      "date": "Fall 2023",
+      "medium": "Oil, acrylic and gold pigment powder on canvas, varnished",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Fall 2023 · Oil, acrylic and gold pigment powder on canvas, varnished",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n001.jpg",
+      "plate_sha256": "231eebcbd1bc8a334b8744d4eb3caab91051a33984cd92ae03667e59a574c5b2",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n001.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n001",
+      "guide_note": "Sultan of Swing sits in the Emotional plane (N-001 · Book N001). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Sultan of Swing?",
+      "riddle_answer": "Emotional (N-001 · Book N001)."
+    },
+    {
+      "id": "n002",
+      "number": "N-002",
+      "compact_id": "N002",
+      "book_order_id": "N002",
+      "dual_id_label": "N-002 · Book N002",
+      "spike_urn": "urn:nuro:spike:work-n002",
+      "section": "I",
+      "title": "Nuro Realm",
+      "date": "Fall 2023",
+      "medium": "Acrylic on black card",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Fall 2023 · Acrylic on black card",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n002.jpg",
+      "plate_sha256": "9b64480a457bf41dfd2b00fcd979f3589e83fa29618e5ff1cf3907a35353cef1",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n002.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n002",
+      "guide_note": "Nuro Realm sits in the Cultural plane (N-002 · Book N002). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Nuro Realm?",
+      "riddle_answer": "Cultural (N-002 · Book N002)."
+    },
+    {
+      "id": "n003",
+      "number": "N-003",
+      "compact_id": "N003",
+      "book_order_id": "N003",
+      "dual_id_label": "N-003 · Book N003",
+      "spike_urn": "urn:nuro:spike:work-n003",
+      "section": "I",
+      "title": "Becoming Nuro",
+      "date": "Begun 2023, revisited 2024",
+      "medium": "Acrylic, oil and mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Begun 2023, revisited 2024 · Acrylic, oil and mixed media on canvas",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n003.jpg",
+      "plate_sha256": "38880aabec63371f324e9b63564881471ae8e5c5363d65fa35ca1d5a01b83be5",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n003.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n003",
+      "guide_note": "Becoming Nuro sits in the Cultural plane (N-003 · Book N003). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Becoming Nuro?",
+      "riddle_answer": "Cultural (N-003 · Book N003)."
+    },
+    {
+      "id": "n004",
+      "number": "N-004",
+      "compact_id": "N004",
+      "book_order_id": "N005",
+      "dual_id_label": "N-004 · Book N005",
+      "spike_urn": "urn:nuro:spike:work-n004",
+      "section": "I",
+      "title": "Free the Mind",
+      "date": "2023-2024",
+      "medium": "Acrylic on canvas with painted mask",
+      "dimensions": "24 × 18 in. (61.0 × 45.7 cm)",
+      "card_subtitle": "2023-2024 · Acrylic on canvas with painted mask",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n004.jpg",
+      "plate_sha256": "8c89a3c3b80c5368d8aeac23e2dd90ee67cfb886184e97041cb0f2c475f2a0e1",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n004.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n004",
+      "guide_note": "Free the Mind sits in the Mental plane (N-004 · Book N005). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Free the Mind?",
+      "riddle_answer": "Mental (N-004 · Book N005)."
+    },
+    {
+      "id": "n005",
+      "number": "N-005",
+      "compact_id": "N005",
+      "book_order_id": "N018",
+      "dual_id_label": "N-005 · Book N018",
+      "spike_urn": "urn:nuro:spike:work-n005",
+      "section": "I",
+      "title": "Illusions",
+      "date": "2023",
+      "medium": "Acrylic, oil, foam, a mask and sculpture runoff on canvas",
+      "dimensions": "36 × 48 in. (91.4 × 121.9 cm)",
+      "card_subtitle": "2023 · Acrylic, oil, foam, a mask and sculpture runoff on canvas",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n005.jpg",
+      "plate_sha256": "6f4877b09ea89bdc99aa01f4306606e3e6912834fd83ee9dfc82dd6e6e5ee223",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "work_n-005",
+        "kind": "work_film",
+        "address": "N-005",
+        "title": "Illusions",
+        "stream_path": "/media/work_n-005.mp4",
+        "aspect": "4:5 portrait",
+        "duration_s": 26.24,
+        "sha256": "72ef9071357c39f77585f01a95b59b04f40dbf23d1e49f84e886a0a9d5eecedf",
+        "captions": [
+          {
+            "time": "6.0s",
+            "text": "so this one i'm going to say is called illusions because of the canvas size right there too"
+          },
+          {
+            "time": "4.9s",
+            "text": "very early OG Genesis one but this one's called illusions because it is"
+          },
+          {
+            "time": "5.5s",
+            "text": "like the mess this messy sculpture but I think this one a lot of illusions in"
+          }
+        ]
+      },
+      "has_direct_work_film": true,
+      "qr_svg_path": "assets/qr/work_n005.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n005",
+      "guide_note": "Illusions sits in the Mental plane (N-005 · Book N018). Tap play to hear Nuro talk directly about this painting.",
+      "riddle_prompt": "What plane of the nuro realm holds Illusions?",
+      "riddle_answer": "Mental (N-005 · Book N018)."
+    },
+    {
+      "id": "n006",
+      "number": "N-006",
+      "compact_id": "N006",
+      "book_order_id": "N013",
+      "dual_id_label": "N-006 · Book N013",
+      "spike_urn": "urn:nuro:spike:work-n006",
+      "section": "I",
+      "title": "The Fallen",
+      "date": "2023",
+      "medium": "Medium to be confirmed",
+      "dimensions": "24 × 18 in. (61.0 × 45.7 cm)",
+      "card_subtitle": "2023 · Medium to be confirmed",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n006.jpg",
+      "plate_sha256": "dfa155a54567055163d3c8298fbe26c672a893d8c30e03f7eb4ebe81d088b96d",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n006.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n006",
+      "guide_note": "The Fallen sits in the Emotional plane (N-006 · Book N013). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Fallen?",
+      "riddle_answer": "Emotional (N-006 · Book N013)."
+    },
+    {
+      "id": "n007",
+      "number": "N-007",
+      "compact_id": "N007",
+      "book_order_id": "N014",
+      "dual_id_label": "N-007 · Book N014",
+      "spike_urn": "urn:nuro:spike:work-n007",
+      "section": "I",
+      "title": "The Radish",
+      "date": "2023",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023 · Mixed media on canvas",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n007.jpg",
+      "plate_sha256": "1c8abab47a200ef271c5b9772ed478a1df2292b429c2301cad8f0ccc3983f04e",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n007.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n007",
+      "guide_note": "The Radish sits in the Mental plane (N-007 · Book N014). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Radish?",
+      "riddle_answer": "Mental (N-007 · Book N014)."
+    },
+    {
+      "id": "n008",
+      "number": "N-008",
+      "compact_id": "N008",
+      "book_order_id": "N015",
+      "dual_id_label": "N-008 · Book N015",
+      "spike_urn": "urn:nuro:spike:work-n008",
+      "section": "I",
+      "title": "Inner Beauty",
+      "date": "2023-2024",
+      "medium": "Oil on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023-2024 · Oil on canvas",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n008.jpg",
+      "plate_sha256": "b552928335ea44fb6aeca44a9b3ed4934347ebb47dd7ed8cc1223efc1ce2940b",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n008.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n008",
+      "guide_note": "Inner Beauty sits in the Emotional plane (N-008 · Book N015). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Inner Beauty?",
+      "riddle_answer": "Emotional (N-008 · Book N015)."
+    },
+    {
+      "id": "n009",
+      "number": "N-009",
+      "compact_id": "N009",
+      "book_order_id": "N020",
+      "dual_id_label": "N-009 · Book N020",
+      "spike_urn": "urn:nuro:spike:work-n009",
+      "section": "I",
+      "title": "Ride the Wave",
+      "date": "2023",
+      "medium": "Acrylic and oil on canvas",
+      "dimensions": "24 × 18 in. (61.0 × 45.7 cm)",
+      "card_subtitle": "2023 · Acrylic and oil on canvas",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n009.jpg",
+      "plate_sha256": "5ebe76dc8755daf655549edb8ee2ac1afec4858d8ec3b3e86a8b9b3baf66eaea",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n009.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n009",
+      "guide_note": "Ride the Wave sits in the Mental plane (N-009 · Book N020). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Ride the Wave?",
+      "riddle_answer": "Mental (N-009 · Book N020)."
+    },
+    {
+      "id": "n010",
+      "number": "N-010",
+      "compact_id": "N010",
+      "book_order_id": "N023",
+      "dual_id_label": "N-010 · Book N023",
+      "spike_urn": "urn:nuro:spike:work-n010",
+      "section": "I",
+      "title": "The Emergence",
+      "date": "2023-2024, to be confirmed",
+      "medium": "Acrylic, possibly with oil, on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023-2024, to be confirmed · Acrylic, possibly with oil, on canvas",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n010.jpg",
+      "plate_sha256": "58459bdc1ecc29d5cad423961bba5da5c17faa37e4f57161f7c0b85791b4e755",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n010.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n010",
+      "guide_note": "The Emergence sits in the Spiritual plane (N-010 · Book N023). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Emergence?",
+      "riddle_answer": "Spiritual (N-010 · Book N023)."
+    },
+    {
+      "id": "n011",
+      "number": "N-011",
+      "compact_id": "N011",
+      "book_order_id": "N034",
+      "dual_id_label": "N-011 · Book N034",
+      "spike_urn": "urn:nuro:spike:work-n011",
+      "section": "I",
+      "title": "Jaws",
+      "date": "2023-2024",
+      "medium": "Acrylic, possibly with oil, on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023-2024 · Acrylic, possibly with oil, on canvas",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n011.jpg",
+      "plate_sha256": "095261aa83ec3ed7b6e4d92ca2358070f66b943931733dfc050017611e19ba5b",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n011.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n011",
+      "guide_note": "Jaws sits in the Emotional plane (N-011 · Book N034). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Jaws?",
+      "riddle_answer": "Emotional (N-011 · Book N034)."
+    },
+    {
+      "id": "n012",
+      "number": "N-012",
+      "compact_id": "N012",
+      "book_order_id": "N016",
+      "dual_id_label": "N-012 · Book N016",
+      "spike_urn": "urn:nuro:spike:work-n012",
+      "section": "I",
+      "title": "False Memories",
+      "date": "2023 or 2025, to be confirmed",
+      "medium": "Oil pastel; support to be confirmed",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023 or 2025, to be confirmed · Oil pastel; support to be confirmed",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n012.jpg",
+      "plate_sha256": "f4653cc90f14dab17102ce20712f7a607ef7fece6a45ecd05f052cd8c380cf82",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n012.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n012",
+      "guide_note": "False Memories sits in the Mental plane (N-012 · Book N016). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds False Memories?",
+      "riddle_answer": "Mental (N-012 · Book N016)."
+    },
+    {
+      "id": "n013",
+      "number": "N-013",
+      "compact_id": "N013",
+      "book_order_id": "N006",
+      "dual_id_label": "N-013 · Book N006",
+      "spike_urn": "urn:nuro:spike:work-n013",
+      "section": "I",
+      "title": "The Symbiotic Mind",
+      "date": "2024",
+      "medium": "Acrylic and mixed media on canvas with mask",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024 · Acrylic and mixed media on canvas with mask",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n013.jpg",
+      "plate_sha256": "e3c174b47129507928a41793757efee559b02103b23c8329c6b2384d24b5062b",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "work_n-013",
+        "kind": "work_film",
+        "address": "N-013",
+        "title": "The Symbiotic Mind",
+        "stream_path": "/media/work_n-013.mp4",
+        "aspect": "4:5 portrait",
+        "duration_s": 27.48,
+        "sha256": "3ed8e3100d272b25179f891af9e22f7e1fb257cd55967ffbd26469bc42c8462b",
+        "captions": [
+          {
+            "time": "6.5s",
+            "text": "And so this is a sculptural piece, mostly acrylic, but yeah, this one's, we'll call it the Symbiotic Mind."
+          },
+          {
+            "time": "11.5s",
+            "text": "and yeah great so this is 2003 this is um the the symbiotic mind and so this one was made with this"
+          }
+        ]
+      },
+      "has_direct_work_film": true,
+      "qr_svg_path": "assets/qr/work_n013.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n013",
+      "guide_note": "The Symbiotic Mind sits in the Mental plane (N-013 · Book N006). Tap play to hear Nuro talk directly about this painting.",
+      "riddle_prompt": "What plane of the nuro realm holds The Symbiotic Mind?",
+      "riddle_answer": "Mental (N-013 · Book N006)."
+    },
+    {
+      "id": "n014",
+      "number": "N-014",
+      "compact_id": "N014",
+      "book_order_id": "N007",
+      "dual_id_label": "N-014 · Book N007",
+      "spike_urn": "urn:nuro:spike:work-n014",
+      "section": "I",
+      "title": "The Crooked Brain",
+      "date": "Begun 2023, completed 2026",
+      "medium": "Mixed media on canvas with mask",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Begun 2023, completed 2026 · Mixed media on canvas with mask",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n014.jpg",
+      "plate_sha256": "a74b29ebd1cedb20653e67ae883b0ce0d50db0c927761dd3ed6040a8ab3d6aa6",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n014.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n014",
+      "guide_note": "The Crooked Brain sits in the Mental plane (N-014 · Book N007). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Crooked Brain?",
+      "riddle_answer": "Mental (N-014 · Book N007)."
+    },
+    {
+      "id": "n015",
+      "number": "N-015",
+      "compact_id": "N015",
+      "book_order_id": "N008",
+      "dual_id_label": "N-015 · Book N008",
+      "spike_urn": "urn:nuro:spike:work-n015",
+      "section": "I",
+      "title": "The Pointed Mind",
+      "date": "2023",
+      "medium": "Acrylic and watercolor on canvas with mask",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023 · Acrylic and watercolor on canvas with mask",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n015.jpg",
+      "plate_sha256": "bb9d63825020b4c4fa2aa356ea0c6d97ec06bb869bcdc588c866095d45364a93",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n015.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n015",
+      "guide_note": "The Pointed Mind sits in the Mental plane (N-015 · Book N008). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Pointed Mind?",
+      "riddle_answer": "Mental (N-015 · Book N008)."
+    },
+    {
+      "id": "n016",
+      "number": "N-016",
+      "compact_id": "N016",
+      "book_order_id": "N009",
+      "dual_id_label": "N-016 · Book N009",
+      "spike_urn": "urn:nuro:spike:work-n016",
+      "section": "I",
+      "title": "Verbal Inhibition",
+      "date": "Begun 2023, completed 2026",
+      "medium": "Acrylic on canvas with mask",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Begun 2023, completed 2026 · Acrylic on canvas with mask",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n016.jpg",
+      "plate_sha256": "c02d83ded32f631913eb850e31936cdf95d5aad6c54df7e4adf68618aa6a1bf1",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n016.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n016",
+      "guide_note": "Verbal Inhibition sits in the Emotional plane (N-016 · Book N009). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Verbal Inhibition?",
+      "riddle_answer": "Emotional (N-016 · Book N009)."
+    },
+    {
+      "id": "n017",
+      "number": "N-017",
+      "compact_id": "N017",
+      "book_order_id": "N010",
+      "dual_id_label": "N-017 · Book N010",
+      "spike_urn": "urn:nuro:spike:work-n017",
+      "section": "I",
+      "title": "Spirits",
+      "date": "2023",
+      "medium": "Mixed media on canvas with mask",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023 · Mixed media on canvas with mask",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n017.jpg",
+      "plate_sha256": "372f9ac8965efa3f061de38e45c2da39cf1acc870b3203f851b05bf8e80b5fbf",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n017.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n017",
+      "guide_note": "Spirits sits in the Spiritual plane (N-017 · Book N010). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Spirits?",
+      "riddle_answer": "Spiritual (N-017 · Book N010)."
+    },
+    {
+      "id": "n018",
+      "number": "N-018",
+      "compact_id": "N018",
+      "book_order_id": "N011",
+      "dual_id_label": "N-018 · Book N011",
+      "spike_urn": "urn:nuro:spike:work-n018",
+      "section": "I",
+      "title": "The Partial Spike",
+      "date": "2023",
+      "medium": "Acrylic, possibly with oil, on canvas with mask",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023 · Acrylic, possibly with oil, on canvas with mask",
+      "realm_name": "Physical",
+      "realm_color": "#1d712c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n018.jpg",
+      "plate_sha256": "d9d7099048e83b44da7d94cf8b847993691e34c55898a2629b561904a3bf3c72",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n018.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n018",
+      "guide_note": "The Partial Spike sits in the Physical plane (N-018 · Book N011). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Partial Spike?",
+      "riddle_answer": "Physical (N-018 · Book N011)."
+    },
+    {
+      "id": "n019",
+      "number": "N-019",
+      "compact_id": "N019",
+      "book_order_id": "N012",
+      "dual_id_label": "N-019 · Book N012",
+      "spike_urn": "urn:nuro:spike:work-n019",
+      "section": "I",
+      "title": "Pyar",
+      "date": "2023",
+      "medium": "Acrylic on canvas with mask",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023 · Acrylic on canvas with mask",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n019.jpg",
+      "plate_sha256": "1cebd4ae229eaec23382e85dcc7f2e67b72be94e2cd904e2639cd4e0b46fd3a4",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n019.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n019",
+      "guide_note": "Pyar sits in the Emotional plane (N-019 · Book N012). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Pyar?",
+      "riddle_answer": "Emotional (N-019 · Book N012)."
+    },
+    {
+      "id": "n020",
+      "number": "N-020",
+      "compact_id": "N020",
+      "book_order_id": "N030",
+      "dual_id_label": "N-020 · Book N030",
+      "spike_urn": "urn:nuro:spike:work-n020",
+      "section": "I",
+      "title": "The Black Portal",
+      "date": "2024-2025",
+      "medium": "Mixed media on canvas",
+      "dimensions": "36 × 36 in. (91.4 × 91.4 cm)",
+      "card_subtitle": "2024-2025 · Mixed media on canvas",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n020.jpg",
+      "plate_sha256": "480059245e83ef341c043e4a6fafcfa81e33ae47e5e6bad155551de0b3a1a0ec",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "work_n-020",
+        "kind": "work_film",
+        "address": "N-020",
+        "title": "The Black Portal",
+        "stream_path": "/media/work_n-020.mp4",
+        "aspect": "4:5 portrait",
+        "duration_s": 28.0,
+        "sha256": "6c0cae86e0a20a8a4a05fd3d1654194300aa81b00d22d4002253a358cf646590",
+        "captions": [
+          {
+            "time": "9.2s",
+            "text": "collection um this is called the black portal and so this one was painted in 2024 um completed"
+          },
+          {
+            "time": "9.3s",
+            "text": "year and title it is? 2024 the black portal I'm also debating this it's the black realm but I"
+          }
+        ]
+      },
+      "has_direct_work_film": true,
+      "qr_svg_path": "assets/qr/work_n020.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n020",
+      "guide_note": "The Black Portal sits in the Spiritual plane (N-020 · Book N030). Tap play to hear Nuro talk directly about this painting.",
+      "riddle_prompt": "What plane of the nuro realm holds The Black Portal?",
+      "riddle_answer": "Spiritual (N-020 · Book N030)."
+    },
+    {
+      "id": "n021",
+      "number": "N-021",
+      "compact_id": "N021",
+      "book_order_id": "N045",
+      "dual_id_label": "N-021 · Book N045",
+      "spike_urn": "urn:nuro:spike:work-n021",
+      "section": "I",
+      "title": "The Purple Portal",
+      "date": "2024",
+      "medium": "Acrylic and oil on canvas",
+      "dimensions": "48 × 48 in. (121.9 × 121.9 cm)",
+      "card_subtitle": "2024 · Acrylic and oil on canvas",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n021.jpg",
+      "plate_sha256": "bb281c7ca8017a9193050293fc0d7e4147308db50af04cd69ed9f369ceb5e609",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n021.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n021",
+      "guide_note": "The Purple Portal sits in the Spiritual plane (N-021 · Book N045). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Purple Portal?",
+      "riddle_answer": "Spiritual (N-021 · Book N045)."
+    },
+    {
+      "id": "n022",
+      "number": "N-022",
+      "compact_id": "N022",
+      "book_order_id": null,
+      "dual_id_label": "N-022 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n022",
+      "section": "I",
+      "title": "The Beautiful Brain",
+      "date": "2024",
+      "medium": "Acrylic and oil on canvas",
+      "dimensions": "48 × 48 in. (121.9 × 121.9 cm)",
+      "card_subtitle": "2024 · Acrylic and oil on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n022.jpg",
+      "plate_sha256": "a21da39fc3626298dcc6509f8207433b69750c4d9b79c9ded4d0c8fe333fd151",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n022.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n022",
+      "guide_note": "The Beautiful Brain sits in the Studio Canon plane (N-022 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Beautiful Brain?",
+      "riddle_answer": "Studio Canon (N-022 · Studio Canon)."
+    },
+    {
+      "id": "n023",
+      "number": "N-023",
+      "compact_id": "N023",
+      "book_order_id": "N032",
+      "dual_id_label": "N-023 · Book N032",
+      "spike_urn": "urn:nuro:spike:work-n023",
+      "section": "I",
+      "title": "Emerging from the Depths",
+      "date": "2024",
+      "medium": "Acrylic on canvas",
+      "dimensions": "36 × 36 in. (91.4 × 91.4 cm)",
+      "card_subtitle": "2024 · Acrylic on canvas",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n023.jpg",
+      "plate_sha256": "5a3567151be7ed69d0a652a70e8b6636bbcb6d68ee11ddc16f93b9c7ec7947ec",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n023.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n023",
+      "guide_note": "Emerging from the Depths sits in the Spiritual plane (N-023 · Book N032). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Emerging from the Depths?",
+      "riddle_answer": "Spiritual (N-023 · Book N032)."
+    },
+    {
+      "id": "n024",
+      "number": "N-024",
+      "compact_id": "N024",
+      "book_order_id": "N024",
+      "dual_id_label": "N-024 · Book N024",
+      "spike_urn": "urn:nuro:spike:work-n024",
+      "section": "I",
+      "title": "The Beautiful Dancer",
+      "date": "2024",
+      "medium": "Oil on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024 · Oil on canvas",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n024.jpg",
+      "plate_sha256": "06f4eb978e3fcbed1478c9f389d78404b03bf9acc9ce4828e373a06998f3e74f",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n024.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n024",
+      "guide_note": "The Beautiful Dancer sits in the Emotional plane (N-024 · Book N024). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Beautiful Dancer?",
+      "riddle_answer": "Emotional (N-024 · Book N024)."
+    },
+    {
+      "id": "n025",
+      "number": "N-025",
+      "compact_id": "N025",
+      "book_order_id": "N021",
+      "dual_id_label": "N-025 · Book N021",
+      "spike_urn": "urn:nuro:spike:work-n025",
+      "section": "I",
+      "title": "The Golden Family",
+      "date": "2024-2025",
+      "medium": "Mixed media and gravel on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024-2025 · Mixed media and gravel on canvas",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n025.jpg",
+      "plate_sha256": "b99fad7151caf3c5dc4c68bf5299c650ac9761fffcb0451c0af1d5a4a89cb720",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n025.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n025",
+      "guide_note": "The Golden Family sits in the Emotional plane (N-025 · Book N021). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Golden Family?",
+      "riddle_answer": "Emotional (N-025 · Book N021)."
+    },
+    {
+      "id": "n026",
+      "number": "N-026",
+      "compact_id": "N026",
+      "book_order_id": "N029",
+      "dual_id_label": "N-026 · Book N029",
+      "spike_urn": "urn:nuro:spike:work-n026",
+      "section": "I",
+      "title": "Trash or Treasure",
+      "date": "2024",
+      "medium": "Oil impasto on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024 · Oil impasto on canvas",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n026.jpg",
+      "plate_sha256": "b6c52e650444894d22a59a1b491f224dd13d574ef3ccf6529c1e5774960d4245",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n026.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n026",
+      "guide_note": "Trash or Treasure sits in the Cultural plane (N-026 · Book N029). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Trash or Treasure?",
+      "riddle_answer": "Cultural (N-026 · Book N029)."
+    },
+    {
+      "id": "n027",
+      "number": "N-027",
+      "compact_id": "N027",
+      "book_order_id": "N031",
+      "dual_id_label": "N-027 · Book N031",
+      "spike_urn": "urn:nuro:spike:work-n027",
+      "section": "I",
+      "title": "The Shield",
+      "date": "Begun 2024, completed 2026",
+      "medium": "Oil, acrylic and finger paint on wood panel",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Begun 2024, completed 2026 · Oil, acrylic and finger paint on wood panel",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n027.jpg",
+      "plate_sha256": "e2b7abd0a1f2a1163215638d516301c267a26dc9c4c6e826bd46c8294e4a2d1a",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n027.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n027",
+      "guide_note": "The Shield sits in the Emotional plane (N-027 · Book N031). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Shield?",
+      "riddle_answer": "Emotional (N-027 · Book N031)."
+    },
+    {
+      "id": "n028",
+      "number": "N-028",
+      "compact_id": "N028",
+      "book_order_id": "N036",
+      "dual_id_label": "N-028 · Book N036",
+      "spike_urn": "urn:nuro:spike:work-n028",
+      "section": "I",
+      "title": "The Cosmack Dance",
+      "date": "February 2024",
+      "medium": "Oil pastel on paper",
+      "dimensions": "14 × 11 in. (35.6 × 27.9 cm)",
+      "card_subtitle": "February 2024 · Oil pastel on paper",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n028.jpg",
+      "plate_sha256": "19014304fd2eadea05e42b6c8be5f9d41db1dc33d1f4db926667a1be59d64018",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n028.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n028",
+      "guide_note": "The Cosmack Dance sits in the Mental plane (N-028 · Book N036). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Cosmack Dance?",
+      "riddle_answer": "Mental (N-028 · Book N036)."
+    },
+    {
+      "id": "n029",
+      "number": "N-029",
+      "compact_id": "N029",
+      "book_order_id": null,
+      "dual_id_label": "N-029 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n029",
+      "section": "I",
+      "title": "Mom",
+      "date": "2024",
+      "medium": "Oil pastel and impasto on canvas",
+      "dimensions": "14 × 11 in. (35.6 × 27.9 cm), to be confirmed",
+      "card_subtitle": "2024 · Oil pastel and impasto on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n029.jpg",
+      "plate_sha256": "f0ae3a5c53073c382a4897fb3a604aa2214eff00276fd2ffcd223bedba597769",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n029.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n029",
+      "guide_note": "Mom sits in the Studio Canon plane (N-029 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Mom?",
+      "riddle_answer": "Studio Canon (N-029 · Studio Canon)."
+    },
+    {
+      "id": "n030",
+      "number": "N-030",
+      "compact_id": "N030",
+      "book_order_id": "N038",
+      "dual_id_label": "N-030 · Book N038",
+      "spike_urn": "urn:nuro:spike:work-n030",
+      "section": "I",
+      "title": "The Magical Mushroom Tree",
+      "date": "2024",
+      "medium": "Oil pigment stick on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024 · Oil pigment stick on canvas",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n030.jpg",
+      "plate_sha256": "762b46d37771072c0e69a2ee4cbbff35eb249944ef957c7d64001297cd82d7c3",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n030.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n030",
+      "guide_note": "The Magical Mushroom Tree sits in the Spiritual plane (N-030 · Book N038). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Magical Mushroom Tree?",
+      "riddle_answer": "Spiritual (N-030 · Book N038)."
+    },
+    {
+      "id": "n031",
+      "number": "N-031",
+      "compact_id": "N031",
+      "book_order_id": null,
+      "dual_id_label": "N-031 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n031",
+      "section": "I",
+      "title": "The Joker",
+      "date": "2024",
+      "medium": "Acrylic on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024 · Acrylic on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n031.jpg",
+      "plate_sha256": "9eba099745622cde3a19c65dbb8f7701de5396af9ffe2356983ffdd0e873ab74",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n031.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n031",
+      "guide_note": "The Joker sits in the Studio Canon plane (N-031 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Joker?",
+      "riddle_answer": "Studio Canon (N-031 · Studio Canon)."
+    },
+    {
+      "id": "n032",
+      "number": "N-032",
+      "compact_id": "N032",
+      "book_order_id": "N047",
+      "dual_id_label": "N-032 · Book N047",
+      "spike_urn": "urn:nuro:spike:work-n032",
+      "section": "I",
+      "title": "The Three-Ring Circus",
+      "date": "Spring 2024",
+      "medium": "Acrylic on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Spring 2024 · Acrylic on canvas",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n032.jpg",
+      "plate_sha256": "a5f368000f7b092e8f273e78ad4cd78799d91b32b5bf3be1ea38fc087ab611dd",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n032.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n032",
+      "guide_note": "The Three-Ring Circus sits in the Cultural plane (N-032 · Book N047). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Three-Ring Circus?",
+      "riddle_answer": "Cultural (N-032 · Book N047)."
+    },
+    {
+      "id": "n033",
+      "number": "N-033",
+      "compact_id": "N033",
+      "book_order_id": "N048",
+      "dual_id_label": "N-033 · Book N048",
+      "spike_urn": "urn:nuro:spike:work-n033",
+      "section": "I",
+      "title": "Nuro Emerges",
+      "date": "2024",
+      "medium": "Ink on canvas",
+      "dimensions": "12 × 12 in. (30.5 × 30.5 cm)",
+      "card_subtitle": "2024 · Ink on canvas",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n033.jpg",
+      "plate_sha256": "7da54364a36c9d84936b80d9e79d2a5d4e4ef939d39d727f4c95f0cac5b3b8f8",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n033.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n033",
+      "guide_note": "Nuro Emerges sits in the Cultural plane (N-033 · Book N048). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Nuro Emerges?",
+      "riddle_answer": "Cultural (N-033 · Book N048)."
+    },
+    {
+      "id": "n034",
+      "number": "N-034",
+      "compact_id": "N034",
+      "book_order_id": null,
+      "dual_id_label": "N-034 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n034",
+      "section": "I",
+      "title": "Memory Palace",
+      "date": "2024",
+      "medium": "Ink marker, acrylic, tape and paper on canvas",
+      "dimensions": "36 × 36 in. (91.4 × 91.4 cm)",
+      "card_subtitle": "2024 · Ink marker, acrylic, tape and paper on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n034.jpg",
+      "plate_sha256": "e38e1eb5e2a142e09cba0e8d74816f1891a1f588bfd4116387f4dcab5aef03fd",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n034.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n034",
+      "guide_note": "Memory Palace sits in the Studio Canon plane (N-034 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Memory Palace?",
+      "riddle_answer": "Studio Canon (N-034 · Studio Canon)."
+    },
+    {
+      "id": "n035",
+      "number": "N-035",
+      "compact_id": "N035",
+      "book_order_id": null,
+      "dual_id_label": "N-035 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n035",
+      "section": "I",
+      "title": "Epic",
+      "date": "May 2024",
+      "medium": "Acrylic on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "May 2024 · Acrylic on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n035.jpg",
+      "plate_sha256": "a2cfd9eef95b571c5d8370ab22fc705fa6981e3077eb23f9ea9a36d3ede12f3a",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n035.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n035",
+      "guide_note": "Epic sits in the Studio Canon plane (N-035 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Epic?",
+      "riddle_answer": "Studio Canon (N-035 · Studio Canon)."
+    },
+    {
+      "id": "n036",
+      "number": "N-036",
+      "compact_id": "N036",
+      "book_order_id": "N054",
+      "dual_id_label": "N-036 · Book N054",
+      "spike_urn": "urn:nuro:spike:work-n036",
+      "section": "I",
+      "title": "The Golden Spiral",
+      "date": "2024",
+      "medium": "Acrylic and gold spray paint on canvas",
+      "dimensions": "48 × 36 in. (121.9 × 91.4 cm), to be confirmed",
+      "card_subtitle": "2024 · Acrylic and gold spray paint on canvas",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n036.jpg",
+      "plate_sha256": "a3434d9ade03b8401fef4eb0307742005e98296583952c81cd109f135a6803b3",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n036.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n036",
+      "guide_note": "The Golden Spiral sits in the Mental plane (N-036 · Book N054). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Golden Spiral?",
+      "riddle_answer": "Mental (N-036 · Book N054)."
+    },
+    {
+      "id": "n037",
+      "number": "N-037",
+      "compact_id": "N037",
+      "book_order_id": "N059",
+      "dual_id_label": "N-037 · Book N059",
+      "spike_urn": "urn:nuro:spike:work-n037",
+      "section": "I",
+      "title": "Holy",
+      "date": "c. 2024, to be confirmed",
+      "medium": "Paint on torn canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "c. 2024, to be confirmed · Paint on torn canvas",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n037.jpg",
+      "plate_sha256": "b877089b95b1d35be19626668a1c78be7d8b009293d32278a8e2366034ce7b26",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n037.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n037",
+      "guide_note": "Holy sits in the Emotional plane (N-037 · Book N059). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Holy?",
+      "riddle_answer": "Emotional (N-037 · Book N059)."
+    },
+    {
+      "id": "n038",
+      "number": "N-038",
+      "compact_id": "N038",
+      "book_order_id": "N035",
+      "dual_id_label": "N-038 · Book N035",
+      "spike_urn": "urn:nuro:spike:work-n038",
+      "section": "I",
+      "title": "Victory",
+      "date": "Date unrecorded",
+      "medium": "Medium to be confirmed",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Date unrecorded · Medium to be confirmed",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n038.jpg",
+      "plate_sha256": "6d9971b455b9cc6b0a75cfd04b52985c60f62b6e754795bc0a8a9360a90cb59b",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n038.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n038",
+      "guide_note": "Victory sits in the Emotional plane (N-038 · Book N035). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Victory?",
+      "riddle_answer": "Emotional (N-038 · Book N035)."
+    },
+    {
+      "id": "n039",
+      "number": "N-039",
+      "compact_id": "N039",
+      "book_order_id": "N040",
+      "dual_id_label": "N-039 · Book N040",
+      "spike_urn": "urn:nuro:spike:work-n039",
+      "section": "I",
+      "title": "The Forgotten II",
+      "date": "2024",
+      "medium": "Mixed media on canvas",
+      "dimensions": "20 × 16 in. (50.8 × 40.6 cm)",
+      "card_subtitle": "2024 · Mixed media on canvas",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n039.jpg",
+      "plate_sha256": "a99cc05aaf62eb5d625591fc8d8cd2fd99a13df7d6d221b90407c59086390650",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n039.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n039",
+      "guide_note": "The Forgotten II sits in the Mental plane (N-039 · Book N040). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Forgotten II?",
+      "riddle_answer": "Mental (N-039 · Book N040)."
+    },
+    {
+      "id": "n040",
+      "number": "N-040",
+      "compact_id": "N040",
+      "book_order_id": "N004",
+      "dual_id_label": "N-040 · Book N004",
+      "spike_urn": "urn:nuro:spike:work-n040",
+      "section": "I",
+      "title": "New Nuro",
+      "date": "2026",
+      "medium": "Acrylic on black canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2026 · Acrylic on black canvas",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n040.jpg",
+      "plate_sha256": "87ebbf81e0a2868d6ef9bb240572f644ab93811c82270ce63a4abcdca8226318",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n040.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n040",
+      "guide_note": "New Nuro sits in the Cultural plane (N-040 · Book N004). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds New Nuro?",
+      "riddle_answer": "Cultural (N-040 · Book N004)."
+    },
+    {
+      "id": "n041",
+      "number": "N-041",
+      "compact_id": "N041",
+      "book_order_id": "N026",
+      "dual_id_label": "N-041 · Book N026",
+      "spike_urn": "urn:nuro:spike:work-n041",
+      "section": "I",
+      "title": "The Revisitation",
+      "date": "2026",
+      "medium": "Oil impasto on canvas",
+      "dimensions": "36 × 36 in. (91.4 × 91.4 cm)",
+      "card_subtitle": "2026 · Oil impasto on canvas",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n041.jpg",
+      "plate_sha256": "522af3c774dd4f1bd2e0912e8c0faf32ce37aa5f86c40441312e294564b70e97",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n041.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n041",
+      "guide_note": "The Revisitation sits in the Emotional plane (N-041 · Book N026). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Revisitation?",
+      "riddle_answer": "Emotional (N-041 · Book N026)."
+    },
+    {
+      "id": "n042",
+      "number": "N-042",
+      "compact_id": "N042",
+      "book_order_id": null,
+      "dual_id_label": "N-042 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n042",
+      "section": "I",
+      "title": "HI",
+      "date": "2026",
+      "medium": "Oil, mixed media, spray paint and sculptural elements on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2026 · Oil, mixed media, spray paint and sculptural elements on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n042.jpg",
+      "plate_sha256": "5b80b3590a0bd301f08be1a418de528cddd097ed067cfb363eb174adc9a13b44",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n042.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n042",
+      "guide_note": "HI sits in the Studio Canon plane (N-042 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds HI?",
+      "riddle_answer": "Studio Canon (N-042 · Studio Canon)."
+    },
+    {
+      "id": "n043",
+      "number": "N-043",
+      "compact_id": "N043",
+      "book_order_id": null,
+      "dual_id_label": "N-043 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n043",
+      "section": "I",
+      "title": "The Walnut Wave",
+      "date": "2026",
+      "medium": "Walnut oil and oil impasto on canvas",
+      "dimensions": "18 × 24 in. (45.7 × 61.0 cm)",
+      "card_subtitle": "2026 · Walnut oil and oil impasto on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n043.jpg",
+      "plate_sha256": "a9adf31bf90fa48b3bbb3f32dcefcc3c5344543d0f367e60d1e4811386edc4ca",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n043.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n043",
+      "guide_note": "The Walnut Wave sits in the Studio Canon plane (N-043 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Walnut Wave?",
+      "riddle_answer": "Studio Canon (N-043 · Studio Canon)."
+    },
+    {
+      "id": "n044",
+      "number": "N-044",
+      "compact_id": "N044",
+      "book_order_id": "N053",
+      "dual_id_label": "N-044 · Book N053",
+      "spike_urn": "urn:nuro:spike:work-n044",
+      "section": "I",
+      "title": "Sonny",
+      "date": "2026",
+      "medium": "Oil pigment stick, ink and mixed media on canvas",
+      "dimensions": "12 × 7 in. (30.5 × 17.8 cm)",
+      "card_subtitle": "2026 · Oil pigment stick, ink and mixed media on canvas",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n044.jpg",
+      "plate_sha256": "c64da43c93eba521f3fa0f1eecc92aff16be862f01c89c9382136780295534a0",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "work_n-044",
+        "kind": "work_film",
+        "address": "N-044",
+        "title": "Sonny",
+        "stream_path": "/media/work_n-044.mp4",
+        "aspect": "4:5 portrait",
+        "duration_s": 24.84,
+        "sha256": "da35c02c662d734f18cbcc475144f380e6f3ca8eeb14def1f26e3d97f72089ec",
+        "captions": [
+          {
+            "time": "4.6s",
+            "text": "smiley you know what okay I have to call this one Sonny so my my first my name"
+          },
+          {
+            "time": "10.8s",
+            "text": "this is Sonny for sure he's got a star he's a starfish for sure oh yeah oh cool"
+          }
+        ]
+      },
+      "has_direct_work_film": true,
+      "qr_svg_path": "assets/qr/work_n044.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n044",
+      "guide_note": "Sonny sits in the Emotional plane (N-044 · Book N053). Tap play to hear Nuro talk directly about this painting.",
+      "riddle_prompt": "What plane of the nuro realm holds Sonny?",
+      "riddle_answer": "Emotional (N-044 · Book N053)."
+    },
+    {
+      "id": "n045",
+      "number": "N-045",
+      "compact_id": "N045",
+      "book_order_id": null,
+      "dual_id_label": "N-045 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n045",
+      "section": "II",
+      "title": "Mixed States",
+      "date": "2023",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023 · Mixed media on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n045.jpg",
+      "plate_sha256": "9a30e2e628bc9b74049e54b9dcda9adfebb90257aa4a4a4fc0110c834091aaf8",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n045.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n045",
+      "guide_note": "Mixed States sits in the Studio Canon plane (N-045 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Mixed States?",
+      "riddle_answer": "Studio Canon (N-045 · Studio Canon)."
+    },
+    {
+      "id": "n046",
+      "number": "N-046",
+      "compact_id": "N046",
+      "book_order_id": "N022",
+      "dual_id_label": "N-046 · Book N022",
+      "spike_urn": "urn:nuro:spike:work-n046",
+      "section": "II",
+      "title": "Azadi",
+      "date": "2025",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2025 · Mixed media on canvas",
+      "realm_name": "Spiritual",
+      "realm_color": "#9b3cab",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n046.jpg",
+      "plate_sha256": "4db7fa5460b43bf7d3e30f26dce20111821dff05662fd7b29b30041d8aa5461d",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "work_n-046",
+        "kind": "work_film",
+        "address": "N-046",
+        "title": "Azadi",
+        "stream_path": "/media/work_n-046.mp4",
+        "aspect": "4:5 portrait",
+        "duration_s": 25.76,
+        "sha256": "cd157a038498715f5154958d9e0f312fb37f26eb6c54390943f6bb45cb61c7b9",
+        "captions": [
+          {
+            "time": "12.6s",
+            "text": "so this one is called um azadi a-z-a-a-d i um and this is one that was oil and also actually"
+          },
+          {
+            "time": "2.1s",
+            "text": "there's a big history with Azadi"
+          },
+          {
+            "time": "1.2s",
+            "text": "Azadi meaning freedom"
+          }
+        ]
+      },
+      "has_direct_work_film": true,
+      "qr_svg_path": "assets/qr/work_n046.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n046",
+      "guide_note": "Azadi sits in the Spiritual plane (N-046 · Book N022). Tap play to hear Nuro talk directly about this painting.",
+      "riddle_prompt": "What plane of the nuro realm holds Azadi?",
+      "riddle_answer": "Spiritual (N-046 · Book N022)."
+    },
+    {
+      "id": "n047",
+      "number": "N-047",
+      "compact_id": "N047",
+      "book_order_id": "N025",
+      "dual_id_label": "N-047 · Book N025",
+      "spike_urn": "urn:nuro:spike:work-n047",
+      "section": "II",
+      "title": "Play",
+      "date": "2023 or 2024",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023 or 2024 · Mixed media on canvas",
+      "realm_name": "Emotional",
+      "realm_color": "#ae3b77",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n047.jpg",
+      "plate_sha256": "ef77bcb73d0c9794d97c7528ef97d176503477eb51a37f641c263c4f0ed281a4",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n047.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n047",
+      "guide_note": "Play sits in the Emotional plane (N-047 · Book N025). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Play?",
+      "riddle_answer": "Emotional (N-047 · Book N025)."
+    },
+    {
+      "id": "n048",
+      "number": "N-048",
+      "compact_id": "N048",
+      "book_order_id": "N028",
+      "dual_id_label": "N-048 · Book N028",
+      "spike_urn": "urn:nuro:spike:work-n048",
+      "section": "II",
+      "title": "The Heirloom",
+      "date": "2023-2024",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023-2024 · Mixed media on canvas",
+      "realm_name": "Cultural",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n048.jpg",
+      "plate_sha256": "7f4e254133c14adda6d4c28efd18ad34e5cfb031b60f0a6dcf9d421538941aa3",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n048.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n048",
+      "guide_note": "The Heirloom sits in the Cultural plane (N-048 · Book N028). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Heirloom?",
+      "riddle_answer": "Cultural (N-048 · Book N028)."
+    },
+    {
+      "id": "n049",
+      "number": "N-049",
+      "compact_id": "N049",
+      "book_order_id": null,
+      "dual_id_label": "N-049 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n049",
+      "section": "II",
+      "title": "The Mon",
+      "date": "2024",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024 · Mixed media on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n049.jpg",
+      "plate_sha256": "a463a33bcf120e820eea9af6ac72648965c9f90094d433f0384bc4762311b6e6",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n049.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n049",
+      "guide_note": "The Mon sits in the Studio Canon plane (N-049 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Mon?",
+      "riddle_answer": "Studio Canon (N-049 · Studio Canon)."
+    },
+    {
+      "id": "n050",
+      "number": "N-050",
+      "compact_id": "N050",
+      "book_order_id": null,
+      "dual_id_label": "N-050 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n050",
+      "section": "II",
+      "title": "The Golden Spike",
+      "date": "2024",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024 · Mixed media on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n050.jpg",
+      "plate_sha256": "4a9979392d0cab9d7012f1e67546f7cb2ca8a5f14cb6247094caa15ecfaddccb",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n050.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n050",
+      "guide_note": "The Golden Spike sits in the Studio Canon plane (N-050 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Golden Spike?",
+      "riddle_answer": "Studio Canon (N-050 · Studio Canon)."
+    },
+    {
+      "id": "n051",
+      "number": "N-051",
+      "compact_id": "N051",
+      "book_order_id": "N051",
+      "dual_id_label": "N-051 · Book N051",
+      "spike_urn": "urn:nuro:spike:work-n051",
+      "section": "II",
+      "title": "The Bean",
+      "date": "2026",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2026 · Mixed media on canvas",
+      "realm_name": "Mental",
+      "realm_color": "#28588b",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n051.jpg",
+      "plate_sha256": "31747d0b9074401026059986d7926e7cd9c35718488079465689e56fcd63eaaa",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "work_n-051",
+        "kind": "work_film",
+        "address": "N-051",
+        "title": "The Bean",
+        "stream_path": "/media/work_n-051.mp4",
+        "aspect": "4:5 portrait",
+        "duration_s": 32.92,
+        "sha256": "e77bba426601a2a956ab9d41872e8c3f061c2fe138b33b74b0e250434907dfe8",
+        "captions": [
+          {
+            "time": "6.8s",
+            "text": "tyler's honorary title you earned the title here that was called the bean this one was a 2026 that"
+          },
+          {
+            "time": "8.6s",
+            "text": "bust out the tape okay the bean f you the bean is a winner man i keep thinking of the orca wing"
+          },
+          {
+            "time": "7.8s",
+            "text": "man so this is a this is a this is the bean what's that the bean the bean honestly bro"
+          }
+        ]
+      },
+      "has_direct_work_film": true,
+      "qr_svg_path": "assets/qr/work_n051.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n051",
+      "guide_note": "The Bean sits in the Mental plane (N-051 · Book N051). Tap play to hear Nuro talk directly about this painting.",
+      "riddle_prompt": "What plane of the nuro realm holds The Bean?",
+      "riddle_answer": "Mental (N-051 · Book N051)."
+    },
+    {
+      "id": "n052",
+      "number": "N-052",
+      "compact_id": "N052",
+      "book_order_id": null,
+      "dual_id_label": "N-052 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n052",
+      "section": "II",
+      "title": "The Bubble Portal",
+      "date": "2023-2024",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2023-2024 · Mixed media on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n052.jpg",
+      "plate_sha256": "00067b4896d37666c60a02ea8f1d40d91fce8bd74516a31e5ea584b3e36cc10e",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n052.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n052",
+      "guide_note": "The Bubble Portal sits in the Studio Canon plane (N-052 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Bubble Portal?",
+      "riddle_answer": "Studio Canon (N-052 · Studio Canon)."
+    },
+    {
+      "id": "n053",
+      "number": "N-053",
+      "compact_id": "N053",
+      "book_order_id": null,
+      "dual_id_label": "N-053 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n053",
+      "section": "II",
+      "title": "The Green Portal",
+      "date": "Date pending witness",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Date pending witness · Mixed media on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n053.jpg",
+      "plate_sha256": "2032fadc19f6c06141c65cf25a0c40ff3d24d8afb5597142dc37696c3e5e575f",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n053.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n053",
+      "guide_note": "The Green Portal sits in the Studio Canon plane (N-053 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The Green Portal?",
+      "riddle_answer": "Studio Canon (N-053 · Studio Canon)."
+    },
+    {
+      "id": "n054",
+      "number": "N-054",
+      "compact_id": "N054",
+      "book_order_id": null,
+      "dual_id_label": "N-054 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n054",
+      "section": "II",
+      "title": "New Color Genesis",
+      "date": "2024",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "2024 · Mixed media on canvas",
+      "realm_name": "Studio Canon",
+      "realm_color": "#bca55c",
+      "has_plate": true,
+      "plate_web_path": "assets/plates/work_n054.jpg",
+      "plate_sha256": "0291c0f08996656e3a9706f5462dc46fad745521a109853777cf71c792edf3e7",
+      "reshoot_flagged": false,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": null,
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n054.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n054",
+      "guide_note": "New Color Genesis sits in the Studio Canon plane (N-054 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds New Color Genesis?",
+      "riddle_answer": "Studio Canon (N-054 · Studio Canon)."
+    },
+    {
+      "id": "n055",
+      "number": "N-055",
+      "compact_id": "N055",
+      "book_order_id": null,
+      "dual_id_label": "N-055 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n055",
+      "section": "III",
+      "title": "The paper mask, blue cross",
+      "date": "Date pending witness",
+      "medium": "Paper mask; medium to be confirmed",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Date pending witness · Paper mask; medium to be confirmed",
+      "realm_name": "Masks",
+      "realm_color": "#bca55c",
+      "has_plate": false,
+      "plate_web_path": null,
+      "plate_sha256": "none",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "piece_putting-on-the-mask",
+        "kind": "piece_film",
+        "slug": "putting-on-the-mask",
+        "title": "putting on the mask",
+        "stream_path": "/media/piece_putting-on-the-mask.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 20.93,
+        "sha256": "94e003b8b4a0209eb750fd1f1df2481bf19a00ae1cf9a1b2cfd40f3ea3049399",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,560",
+            "text": "that's great. sweet. perfect."
+          },
+          {
+            "time": "00:00:05,560 --> 00:00:08,620",
+            "text": "oh my gosh. this feels good. and we're back."
+          },
+          {
+            "time": "00:00:08,620 --> 00:00:13,020",
+            "text": "dude, it's been a long time coming back to putting on the mask."
+          },
+          {
+            "time": "00:00:13,020 --> 00:00:15,100",
+            "text": "oh my gosh. i like this one."
+          },
+          {
+            "time": "00:00:15,100 --> 00:00:17,660",
+            "text": "this one's fun one, but  -  i guess it's done."
+          }
+        ]
+      },
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n055.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n055",
+      "guide_note": "The paper mask, blue cross sits in the Masks plane (N-055 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The paper mask, blue cross?",
+      "riddle_answer": "Masks (N-055 · Studio Canon)."
+    },
+    {
+      "id": "n056",
+      "number": "N-056",
+      "compact_id": "N056",
+      "book_order_id": null,
+      "dual_id_label": "N-056 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n056",
+      "section": "III",
+      "title": "The worn mask",
+      "date": "Date pending witness",
+      "medium": "Painted full-face mask; medium to be confirmed",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Date pending witness · Painted full-face mask; medium to be confirmed",
+      "realm_name": "Masks",
+      "realm_color": "#bca55c",
+      "has_plate": false,
+      "plate_web_path": null,
+      "plate_sha256": "none",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "piece_putting-on-the-mask",
+        "kind": "piece_film",
+        "slug": "putting-on-the-mask",
+        "title": "putting on the mask",
+        "stream_path": "/media/piece_putting-on-the-mask.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 20.93,
+        "sha256": "94e003b8b4a0209eb750fd1f1df2481bf19a00ae1cf9a1b2cfd40f3ea3049399",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,560",
+            "text": "that's great. sweet. perfect."
+          },
+          {
+            "time": "00:00:05,560 --> 00:00:08,620",
+            "text": "oh my gosh. this feels good. and we're back."
+          },
+          {
+            "time": "00:00:08,620 --> 00:00:13,020",
+            "text": "dude, it's been a long time coming back to putting on the mask."
+          },
+          {
+            "time": "00:00:13,020 --> 00:00:15,100",
+            "text": "oh my gosh. i like this one."
+          },
+          {
+            "time": "00:00:15,100 --> 00:00:17,660",
+            "text": "this one's fun one, but  -  i guess it's done."
+          }
+        ]
+      },
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n056.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n056",
+      "guide_note": "The worn mask sits in the Masks plane (N-056 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The worn mask?",
+      "riddle_answer": "Masks (N-056 · Studio Canon)."
+    },
+    {
+      "id": "n057",
+      "number": "N-057",
+      "compact_id": "N057",
+      "book_order_id": null,
+      "dual_id_label": "N-057 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n057",
+      "section": "III",
+      "title": "The blue crest, on its board",
+      "date": "Date pending witness",
+      "medium": "Painted mask on a painted board",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Date pending witness · Painted mask on a painted board",
+      "realm_name": "Masks",
+      "realm_color": "#bca55c",
+      "has_plate": false,
+      "plate_web_path": null,
+      "plate_sha256": "none",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "piece_putting-on-the-mask",
+        "kind": "piece_film",
+        "slug": "putting-on-the-mask",
+        "title": "putting on the mask",
+        "stream_path": "/media/piece_putting-on-the-mask.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 20.93,
+        "sha256": "94e003b8b4a0209eb750fd1f1df2481bf19a00ae1cf9a1b2cfd40f3ea3049399",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,560",
+            "text": "that's great. sweet. perfect."
+          },
+          {
+            "time": "00:00:05,560 --> 00:00:08,620",
+            "text": "oh my gosh. this feels good. and we're back."
+          },
+          {
+            "time": "00:00:08,620 --> 00:00:13,020",
+            "text": "dude, it's been a long time coming back to putting on the mask."
+          },
+          {
+            "time": "00:00:13,020 --> 00:00:15,100",
+            "text": "oh my gosh. i like this one."
+          },
+          {
+            "time": "00:00:15,100 --> 00:00:17,660",
+            "text": "this one's fun one, but  -  i guess it's done."
+          }
+        ]
+      },
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n057.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n057",
+      "guide_note": "The blue crest, on its board sits in the Masks plane (N-057 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The blue crest, on its board?",
+      "riddle_answer": "Masks (N-057 · Studio Canon)."
+    },
+    {
+      "id": "n058",
+      "number": "N-058",
+      "compact_id": "N058",
+      "book_order_id": null,
+      "dual_id_label": "N-058 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n058",
+      "section": "III",
+      "title": "The mask in many colors",
+      "date": "Date pending witness",
+      "medium": "Painted mask on a board",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Date pending witness · Painted mask on a board",
+      "realm_name": "Masks",
+      "realm_color": "#bca55c",
+      "has_plate": false,
+      "plate_web_path": null,
+      "plate_sha256": "none",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "piece_putting-on-the-mask",
+        "kind": "piece_film",
+        "slug": "putting-on-the-mask",
+        "title": "putting on the mask",
+        "stream_path": "/media/piece_putting-on-the-mask.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 20.93,
+        "sha256": "94e003b8b4a0209eb750fd1f1df2481bf19a00ae1cf9a1b2cfd40f3ea3049399",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,560",
+            "text": "that's great. sweet. perfect."
+          },
+          {
+            "time": "00:00:05,560 --> 00:00:08,620",
+            "text": "oh my gosh. this feels good. and we're back."
+          },
+          {
+            "time": "00:00:08,620 --> 00:00:13,020",
+            "text": "dude, it's been a long time coming back to putting on the mask."
+          },
+          {
+            "time": "00:00:13,020 --> 00:00:15,100",
+            "text": "oh my gosh. i like this one."
+          },
+          {
+            "time": "00:00:15,100 --> 00:00:17,660",
+            "text": "this one's fun one, but  -  i guess it's done."
+          }
+        ]
+      },
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n058.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n058",
+      "guide_note": "The mask in many colors sits in the Masks plane (N-058 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The mask in many colors?",
+      "riddle_answer": "Masks (N-058 · Studio Canon)."
+    },
+    {
+      "id": "n059",
+      "number": "N-059",
+      "compact_id": "N059",
+      "book_order_id": null,
+      "dual_id_label": "N-059 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n059",
+      "section": "III",
+      "title": "Two faces on a disc",
+      "date": "Date pending witness",
+      "medium": "Two painted masks on a round painted panel",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Date pending witness · Two painted masks on a round painted panel",
+      "realm_name": "Masks",
+      "realm_color": "#bca55c",
+      "has_plate": false,
+      "plate_web_path": null,
+      "plate_sha256": "none",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "piece_putting-on-the-mask",
+        "kind": "piece_film",
+        "slug": "putting-on-the-mask",
+        "title": "putting on the mask",
+        "stream_path": "/media/piece_putting-on-the-mask.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 20.93,
+        "sha256": "94e003b8b4a0209eb750fd1f1df2481bf19a00ae1cf9a1b2cfd40f3ea3049399",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,560",
+            "text": "that's great. sweet. perfect."
+          },
+          {
+            "time": "00:00:05,560 --> 00:00:08,620",
+            "text": "oh my gosh. this feels good. and we're back."
+          },
+          {
+            "time": "00:00:08,620 --> 00:00:13,020",
+            "text": "dude, it's been a long time coming back to putting on the mask."
+          },
+          {
+            "time": "00:00:13,020 --> 00:00:15,100",
+            "text": "oh my gosh. i like this one."
+          },
+          {
+            "time": "00:00:15,100 --> 00:00:17,660",
+            "text": "this one's fun one, but  -  i guess it's done."
+          }
+        ]
+      },
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n059.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n059",
+      "guide_note": "Two faces on a disc sits in the Masks plane (N-059 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds Two faces on a disc?",
+      "riddle_answer": "Masks (N-059 · Studio Canon)."
+    },
+    {
+      "id": "n060",
+      "number": "N-060",
+      "compact_id": "N060",
+      "book_order_id": null,
+      "dual_id_label": "N-060 · Studio Canon",
+      "spike_urn": "urn:nuro:spike:work-n060",
+      "section": "III",
+      "title": "The dark form on the floor",
+      "date": "Date pending witness",
+      "medium": "Mixed media on canvas",
+      "dimensions": "Dimensions to be confirmed",
+      "card_subtitle": "Date pending witness · Mixed media on canvas",
+      "realm_name": "Masks",
+      "realm_color": "#bca55c",
+      "has_plate": false,
+      "plate_web_path": null,
+      "plate_sha256": "none",
+      "reshoot_flagged": true,
+      "witness_status": "candidate_pending_witness",
+      "artist_accepted": false,
+      "price": "SET_BY_NURO",
+      "film": {
+        "media_id": "piece_putting-on-the-mask",
+        "kind": "piece_film",
+        "slug": "putting-on-the-mask",
+        "title": "putting on the mask",
+        "stream_path": "/media/piece_putting-on-the-mask.mp4",
+        "aspect": "16:9 studio",
+        "duration_s": 20.93,
+        "sha256": "94e003b8b4a0209eb750fd1f1df2481bf19a00ae1cf9a1b2cfd40f3ea3049399",
+        "captions": [
+          {
+            "time": "00:00:03,000 --> 00:00:05,560",
+            "text": "that's great. sweet. perfect."
+          },
+          {
+            "time": "00:00:05,560 --> 00:00:08,620",
+            "text": "oh my gosh. this feels good. and we're back."
+          },
+          {
+            "time": "00:00:08,620 --> 00:00:13,020",
+            "text": "dude, it's been a long time coming back to putting on the mask."
+          },
+          {
+            "time": "00:00:13,020 --> 00:00:15,100",
+            "text": "oh my gosh. i like this one."
+          },
+          {
+            "time": "00:00:15,100 --> 00:00:17,660",
+            "text": "this one's fun one, but  -  i guess it's done."
+          }
+        ]
+      },
+      "has_direct_work_film": false,
+      "qr_svg_path": "assets/qr/work_n060.svg",
+      "qr_url": "https://nuro-realm.github.io/?work=n060",
+      "guide_note": "The dark form on the floor sits in the Masks plane (N-060 · Studio Canon). Ask Nuro about its materials, placement, or private collector inquiry.",
+      "riddle_prompt": "What plane of the nuro realm holds The dark form on the floor?",
+      "riddle_answer": "Masks (N-060 · Studio Canon)."
+    }
+  ],
+  "thematic_films": [
+    {
+      "media_id": "piece_art-is-healing",
+      "kind": "piece_film",
+      "slug": "art-is-healing",
+      "title": "art is healing therapy",
+      "stream_path": "/media/piece_art-is-healing.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 21.8,
+      "sha256": "f3cd2f5b2eaf883729b38eb3deeaaabd9768776b97a6b30f1207ac7cff97d893",
+      "captions": [
+        {
+          "time": "00:00:03,040 --> 00:00:07,200",
+          "text": "each piece has its own, you know, has its own agenda."
+        },
+        {
+          "time": "00:00:07,200 --> 00:00:07,920",
+          "text": "it's not me."
+        },
+        {
+          "time": "00:00:07,920 --> 00:00:11,001",
+          "text": "like when i'm painting, there's something coming through me."
+        },
+        {
+          "time": "00:00:11,671 --> 00:00:13,201",
+          "text": "art is healing therapy."
+        },
+        {
+          "time": "00:00:13,201 --> 00:00:18,801",
+          "text": "it's a way for me to connect with Vinny, my brother who passed, you know, six years ago."
+        }
+      ]
+    },
+    {
+      "media_id": "piece_beautiful-brain",
+      "kind": "piece_film",
+      "slug": "beautiful-brain",
+      "title": "beautiful brain",
+      "stream_path": "/media/piece_beautiful-brain.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 50.22,
+      "sha256": "ae9605185824247fe61c119900d71f7cf8aa684f003cab0ce672bb9c38c8449c",
+      "captions": [
+        {
+          "time": "00:00:03,000 --> 00:00:05,900",
+          "text": "and i love the part of me that was expressive in this."
+        },
+        {
+          "time": "00:00:06,300 --> 00:00:08,565",
+          "text": "you know, it has some of my favorite things,"
+        },
+        {
+          "time": "00:00:08,605 --> 00:00:11,265",
+          "text": "like this is my daughter's handprints, you know,"
+        },
+        {
+          "time": "00:00:11,345 --> 00:00:15,045",
+          "text": "when she was, this was like two, almost about  - "
+        },
+        {
+          "time": "00:00:15,125 --> 00:00:17,186",
+          "text": "yeah, two, almost exactly two years ago,"
+        },
+        {
+          "time": "00:00:17,226 --> 00:00:18,777",
+          "text": "maybe a little more than that."
+        },
+        {
+          "time": "00:00:18,817 --> 00:00:22,357",
+          "text": "so we captured a moment in time with my handprints and my daughter's."
+        },
+        {
+          "time": "00:00:23,010 --> 00:00:26,193",
+          "text": "but maybe i'd say this would be the beautiful brain, you know,"
+        },
+        {
+          "time": "00:00:26,593 --> 00:00:28,353",
+          "text": "like this is the beautiful brain."
+        },
+        {
+          "time": "00:00:30,029 --> 00:00:33,079",
+          "text": "remembering that perspective and experience  - "
+        },
+        {
+          "time": "00:00:33,169 --> 00:00:35,281",
+          "text": "like i would rotate the canvas, you know,"
+        },
+        {
+          "time": "00:00:35,321 --> 00:00:37,561",
+          "text": "and i would paint in different orientations,"
+        },
+        {
+          "time": "00:00:37,601 --> 00:00:39,481",
+          "text": "like that's how this drip came."
+        },
+        {
+          "time": "00:00:39,521 --> 00:00:41,721",
+          "text": "and i love this part  -  i love the part"
+        },
+        {
+          "time": "00:00:41,761 --> 00:00:44,061",
+          "text": "that it's like this really, you know,"
+        },
+        {
+          "time": "00:00:44,101 --> 00:00:47,233",
+          "text": "incredible texture down here  -  and that is dripping this way."
+        }
+      ]
+    },
+    {
+      "media_id": "piece_becoming-nuro",
+      "kind": "piece_film",
+      "slug": "becoming-nuro",
+      "title": "becoming nuro",
+      "stream_path": "/media/piece_becoming-nuro.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 50.33,
+      "sha256": "aae29fbd82431c5f0b1056262cd3507481bbc08f09cfd387c084822076803655",
+      "captions": [
+        {
+          "time": "00:00:03,000 --> 00:00:05,877",
+          "text": "it feels actually really good to not be wearing the mask"
+        },
+        {
+          "time": "00:00:05,877 --> 00:00:08,703",
+          "text": "did i like lose the mask  -  what did i do with the mask?"
+        },
+        {
+          "time": "00:00:09,223 --> 00:00:11,284",
+          "text": "heck yeah baby. i didn't even know that."
+        },
+        {
+          "time": "00:00:12,684 --> 00:00:16,122",
+          "text": "nuro's  -  yeah, i was like, what? i don't know, man. it feels great."
+        },
+        {
+          "time": "00:00:16,122 --> 00:00:20,262",
+          "text": "i think i felt like, to be nuro for a long time, the mask had to be on."
+        },
+        {
+          "time": "00:00:20,262 --> 00:00:22,302",
+          "text": "and now it's like, no  -  i am this."
+        },
+        {
+          "time": "00:00:22,302 --> 00:00:24,742",
+          "text": "because: free the mask, yeah. becoming."
+        },
+        {
+          "time": "00:00:24,742 --> 00:00:28,078",
+          "text": "sometimes you got to put it on, sometimes you got to take it off."
+        },
+        {
+          "time": "00:00:28,078 --> 00:00:30,547",
+          "text": "i think before it would have been like, nuro's  - "
+        },
+        {
+          "time": "00:00:31,567 --> 00:00:33,847",
+          "text": "yeah, i'd be like, yeah, nuro's me for sure."
+        },
+        {
+          "time": "00:00:33,847 --> 00:00:36,469",
+          "text": "but it's like, nuro's really me with it on. but no."
+        },
+        {
+          "time": "00:00:36,469 --> 00:00:39,729",
+          "text": "this  -  i was thinking like the personal statement,"
+        },
+        {
+          "time": "00:00:39,729 --> 00:00:42,096",
+          "text": "right up here: it's got to be 'becoming nuro.'"
+        },
+        {
+          "time": "00:00:43,636 --> 00:00:47,036",
+          "text": "didn't you know? jim carrey in the mask. it's time to become nuro."
+        }
+      ]
+    },
+    {
+      "media_id": "piece_creating-the-nuro-realm",
+      "kind": "piece_film",
+      "slug": "creating-the-nuro-realm",
+      "title": "creating the nuro realm, finally",
+      "stream_path": "/media/piece_creating-the-nuro-realm.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 33.73,
+      "sha256": "16206a3320e120d61687e989a78ca416ac6cb62d744eec9125fe601295a9b570",
+      "captions": [
+        {
+          "time": "00:00:03,250 --> 00:00:04,750",
+          "text": "i painted this one in hawaii,"
+        },
+        {
+          "time": "00:00:05,400 --> 00:00:06,700",
+          "text": "this one i like,"
+        },
+        {
+          "time": "00:00:06,800 --> 00:00:07,500",
+          "text": "this is fun."
+        },
+        {
+          "time": "00:00:09,850 --> 00:00:12,250",
+          "text": "this is fun."
+        },
+        {
+          "time": "00:00:12,450 --> 00:00:14,750",
+          "text": "feels like, you know, setting up your huge"
+        },
+        {
+          "time": "00:00:14,750 --> 00:00:17,600",
+          "text": "studio gallery slash college dorm room"
+        },
+        {
+          "time": "00:00:17,600 --> 00:00:19,350",
+          "text": "or something. it's fun."
+        },
+        {
+          "time": "00:00:20,100 --> 00:00:22,800",
+          "text": "yeah, i'm just grabbing some ones that i like"
+        },
+        {
+          "time": "00:00:22,800 --> 00:00:25,850",
+          "text": "and i don't know. just putting some things up"
+        },
+        {
+          "time": "00:00:25,850 --> 00:00:27,450",
+          "text": "feels good."
+        },
+        {
+          "time": "00:00:27,500 --> 00:00:30,700",
+          "text": "but yeah, feels like creating the nuro realm finally."
+        }
+      ]
+    },
+    {
+      "media_id": "piece_putting-on-the-mask",
+      "kind": "piece_film",
+      "slug": "putting-on-the-mask",
+      "title": "putting on the mask",
+      "stream_path": "/media/piece_putting-on-the-mask.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 20.93,
+      "sha256": "94e003b8b4a0209eb750fd1f1df2481bf19a00ae1cf9a1b2cfd40f3ea3049399",
+      "captions": [
+        {
+          "time": "00:00:03,000 --> 00:00:05,560",
+          "text": "that's great. sweet. perfect."
+        },
+        {
+          "time": "00:00:05,560 --> 00:00:08,620",
+          "text": "oh my gosh. this feels good. and we're back."
+        },
+        {
+          "time": "00:00:08,620 --> 00:00:13,020",
+          "text": "dude, it's been a long time coming back to putting on the mask."
+        },
+        {
+          "time": "00:00:13,020 --> 00:00:15,100",
+          "text": "oh my gosh. i like this one."
+        },
+        {
+          "time": "00:00:15,100 --> 00:00:17,660",
+          "text": "this one's fun one, but  -  i guess it's done."
+        }
+      ]
+    },
+    {
+      "media_id": "piece_the-beauty-of-painting",
+      "kind": "piece_film",
+      "slug": "the-beauty-of-painting",
+      "title": "the beauty of painting",
+      "stream_path": "/media/piece_the-beauty-of-painting.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 32.86,
+      "sha256": "a0bde2037ad98b63cb0e08878b1be04c32a22eb2f53856733e9d02dea3650bf1",
+      "captions": [
+        {
+          "time": "00:00:03,000 --> 00:00:06,160",
+          "text": "yeah  -  that's the beauty of painting, man."
+        },
+        {
+          "time": "00:00:06,240 --> 00:00:10,240",
+          "text": "every one is a journey. and it's like, when you have an open heart, open mind,"
+        },
+        {
+          "time": "00:00:11,060 --> 00:00:13,988",
+          "text": "whatever wants to come into being is beautiful, you know?"
+        },
+        {
+          "time": "00:00:14,788 --> 00:00:16,628",
+          "text": "it's fun. like, sometimes, i mean,"
+        },
+        {
+          "time": "00:00:16,628 --> 00:00:19,368",
+          "text": "there's pieces where i'll, like, sketch out something"
+        },
+        {
+          "time": "00:00:19,368 --> 00:00:23,419",
+          "text": "and have like it, and then it just will go in a completely different direction."
+        },
+        {
+          "time": "00:00:23,879 --> 00:00:29,799",
+          "text": "and it's like, i'm just here for whatever, wherever it's supposed to go."
+        }
+      ]
+    },
+    {
+      "media_id": "piece_the-ceremony",
+      "kind": "piece_film",
+      "slug": "the-ceremony",
+      "title": "the ceremony",
+      "stream_path": "/media/piece_the-ceremony.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 21.9,
+      "sha256": "0d4cb89056a6eac8c3c37b57fbf9c29a888ea27f829ff4c7479125785b4d8758",
+      "captions": [
+        {
+          "time": "00:00:03,000 --> 00:00:04,580",
+          "text": "and i'll be running my hands  - "
+        },
+        {
+          "time": "00:00:04,600 --> 00:00:06,620",
+          "text": "it's, you know, reminds me of the scene"
+        },
+        {
+          "time": "00:00:06,660 --> 00:00:07,800",
+          "text": "from the lion king"
+        },
+        {
+          "time": "00:00:07,850 --> 00:00:09,420",
+          "text": "when rafiki, you know, paste  - "
+        },
+        {
+          "time": "00:00:09,450 --> 00:00:12,350",
+          "text": "the smear over simba's forehead."
+        },
+        {
+          "time": "00:00:12,500 --> 00:00:15,920",
+          "text": "like, when i'm painting, there's  -  it's like a ceremony to me."
+        },
+        {
+          "time": "00:00:16,000 --> 00:00:18,850",
+          "text": "it's something that is really sacred about it."
+        }
+      ]
+    },
+    {
+      "media_id": "piece_the-paint",
+      "kind": "piece_film",
+      "slug": "the-paint",
+      "title": "walnut oil",
+      "stream_path": "/media/piece_the-paint.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 28.97,
+      "sha256": "3c8c865202c6fc7fdf34afc601060c9a89c4b8a8180c62af04b2f4522b51253c",
+      "captions": [
+        {
+          "time": "00:00:03,580 --> 00:00:05,980",
+          "text": "so i'm allergic to nuts"
+        },
+        {
+          "time": "00:00:05,980 --> 00:00:11,060",
+          "text": "and i have my small revenge against walnuts by painting with walnut oil."
+        },
+        {
+          "time": "00:00:12,720 --> 00:00:15,380",
+          "text": "that's my little stand against the walnuts  - "
+        },
+        {
+          "time": "00:00:15,380 --> 00:00:18,540",
+          "text": "i guess. or some crazy thing i'm doing here."
+        },
+        {
+          "time": "00:00:20,420 --> 00:00:24,500",
+          "text": "all right  -  so actually, i've been excited for this."
+        },
+        {
+          "time": "00:00:24,500 --> 00:00:25,500",
+          "text": "all right. sweet."
+        }
+      ]
+    },
+    {
+      "media_id": "piece_watercolor-in-oil",
+      "kind": "piece_film",
+      "slug": "watercolor-in-oil",
+      "title": "a watercolor, except in oil",
+      "stream_path": "/media/piece_watercolor-in-oil.mp4",
+      "aspect": "16:9 studio",
+      "duration_s": 19.3,
+      "sha256": "9d2532880f6e19e2ecccf4e9fa8ab50d20b19e69c2137d5fdcfe7519d778c588",
+      "captions": [
+        {
+          "time": "00:00:03,800 --> 00:00:06,450",
+          "text": "you know, different colors, and i just, i like this,"
+        },
+        {
+          "time": "00:00:06,500 --> 00:00:08,800",
+          "text": "it's almost like a watercolor except in oil,"
+        },
+        {
+          "time": "00:00:08,800 --> 00:00:11,050",
+          "text": "but i'm just kind of, i don't know,"
+        },
+        {
+          "time": "00:00:11,050 --> 00:00:16,100",
+          "text": "i like painting waves and i'm just kind of feeling it."
+        }
+      ]
+    }
+  ],
+  "work_films": [
+    {
+      "media_id": "work_n-051",
+      "kind": "work_film",
+      "address": "N-051",
+      "title": "The Bean",
+      "stream_path": "/media/work_n-051.mp4",
+      "aspect": "4:5 portrait",
+      "duration_s": 32.92,
+      "sha256": "e77bba426601a2a956ab9d41872e8c3f061c2fe138b33b74b0e250434907dfe8",
+      "captions": [
+        {
+          "time": "6.8s",
+          "text": "tyler's honorary title you earned the title here that was called the bean this one was a 2026 that"
+        },
+        {
+          "time": "8.6s",
+          "text": "bust out the tape okay the bean f you the bean is a winner man i keep thinking of the orca wing"
+        },
+        {
+          "time": "7.8s",
+          "text": "man so this is a this is a this is the bean what's that the bean the bean honestly bro"
+        }
+      ]
+    },
+    {
+      "media_id": "work_n-020",
+      "kind": "work_film",
+      "address": "N-020",
+      "title": "The Black Portal",
+      "stream_path": "/media/work_n-020.mp4",
+      "aspect": "4:5 portrait",
+      "duration_s": 28.0,
+      "sha256": "6c0cae86e0a20a8a4a05fd3d1654194300aa81b00d22d4002253a358cf646590",
+      "captions": [
+        {
+          "time": "9.2s",
+          "text": "collection um this is called the black portal and so this one was painted in 2024 um completed"
+        },
+        {
+          "time": "9.3s",
+          "text": "year and title it is? 2024 the black portal I'm also debating this it's the black realm but I"
+        }
+      ]
+    },
+    {
+      "media_id": "work_n-013",
+      "kind": "work_film",
+      "address": "N-013",
+      "title": "The Symbiotic Mind",
+      "stream_path": "/media/work_n-013.mp4",
+      "aspect": "4:5 portrait",
+      "duration_s": 27.48,
+      "sha256": "3ed8e3100d272b25179f891af9e22f7e1fb257cd55967ffbd26469bc42c8462b",
+      "captions": [
+        {
+          "time": "6.5s",
+          "text": "And so this is a sculptural piece, mostly acrylic, but yeah, this one's, we'll call it the Symbiotic Mind."
+        },
+        {
+          "time": "11.5s",
+          "text": "and yeah great so this is 2003 this is um the the symbiotic mind and so this one was made with this"
+        }
+      ]
+    },
+    {
+      "media_id": "work_n-005",
+      "kind": "work_film",
+      "address": "N-005",
+      "title": "Illusions",
+      "stream_path": "/media/work_n-005.mp4",
+      "aspect": "4:5 portrait",
+      "duration_s": 26.24,
+      "sha256": "72ef9071357c39f77585f01a95b59b04f40dbf23d1e49f84e886a0a9d5eecedf",
+      "captions": [
+        {
+          "time": "6.0s",
+          "text": "so this one i'm going to say is called illusions because of the canvas size right there too"
+        },
+        {
+          "time": "4.9s",
+          "text": "very early OG Genesis one but this one's called illusions because it is"
+        },
+        {
+          "time": "5.5s",
+          "text": "like the mess this messy sculpture but I think this one a lot of illusions in"
+        }
+      ]
+    },
+    {
+      "media_id": "work_n-046",
+      "kind": "work_film",
+      "address": "N-046",
+      "title": "Azadi",
+      "stream_path": "/media/work_n-046.mp4",
+      "aspect": "4:5 portrait",
+      "duration_s": 25.76,
+      "sha256": "cd157a038498715f5154958d9e0f312fb37f26eb6c54390943f6bb45cb61c7b9",
+      "captions": [
+        {
+          "time": "12.6s",
+          "text": "so this one is called um azadi a-z-a-a-d i um and this is one that was oil and also actually"
+        },
+        {
+          "time": "2.1s",
+          "text": "there's a big history with Azadi"
+        },
+        {
+          "time": "1.2s",
+          "text": "Azadi meaning freedom"
+        }
+      ]
+    },
+    {
+      "media_id": "work_n-044",
+      "kind": "work_film",
+      "address": "N-044",
+      "title": "Sonny",
+      "stream_path": "/media/work_n-044.mp4",
+      "aspect": "4:5 portrait",
+      "duration_s": 24.84,
+      "sha256": "da35c02c662d734f18cbcc475144f380e6f3ca8eeb14def1f26e3d97f72089ec",
+      "captions": [
+        {
+          "time": "4.6s",
+          "text": "smiley you know what okay I have to call this one Sonny so my my first my name"
+        },
+        {
+          "time": "10.8s",
+          "text": "this is Sonny for sure he's got a star he's a starfish for sure oh yeah oh cool"
+        }
+      ]
+    }
+  ],
+  "state_sha256": "c728cc4e895ff8f9389461ffd4382493bd2299fb07b34f02595f744350d0f5c1"
+}

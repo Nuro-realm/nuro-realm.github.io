@@ -1,9 +1,10 @@
-# Nuro Spikes visitor app
+# Nuro Spikes · A Hike Through the Cosmos of the Mind
 
-Public, film-free gallery guide for eleven Nuro Spikes works. Built from the reviewed `~/NuroSpikes/site/dist` visitor package.
+The iPhone gallery-tour app for the Nuro Realm physical exhibition.
 
 - Live app: https://nuro-realm.github.io/
-- Printable 4 × 6 inch wall labels: https://nuro-realm.github.io/labels/wall-labels.pdf
-- Label QR codes resolve to `https://nuro-realm.github.io/#/spike/<slug>` and were verified with 55 independent OpenCV decodes.
-- Private studio masters and local films are not part of this repository.
-- Prices, reservations, contact submissions and medical claims are out of scope.
+- Printable 4 × 6 inch wall cards: https://nuro-realm.github.io/print/cards/
+- Wall-card PDF: https://nuro-realm.github.io/print/cards/wall-cards.pdf
+- Add to Home Screen in iPhone Safari for the full-screen app with home-screen icon.
+- Prices stay `SET_BY_NURO`. Five `held_by_artist` works are excluded from this public bundle.
+- Legacy 11-work wall labels remain at `/labels/`; old `#/spike/<slug>` links route to the matching work in the new app.
