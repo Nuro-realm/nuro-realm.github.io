@@ -1,0 +1,17 @@
+# Nuro, January 1 2027: nothing of the Realm is public except a title page.
+# GitHub builds this site through Jekyll; everything listed here stays in the
+# repository and is never served. Only index.html and sw.js go out.
+title: Nuro Realm
+exclude:
+  - README.md
+  - assets
+  - css
+  - data
+  - fonts
+  - js
+  - labels
+  - media
+  - print
+  - vendor
+  - manifest.webmanifest
+  - nojekyll.off
