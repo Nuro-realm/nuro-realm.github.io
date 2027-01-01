@@ -752,6 +752,17 @@ async function boot() {
   // Initialize living avatar guide
   state.avatar = new NuroAvatarGuide($("#avatar-canvas"), $("#avatar-photo"), $("#avatar-mode-chip"));
 
+  // On iPhone Safari, offer the one-time Add to Home Screen hint until installed.
+  const installHint = $("#btn-install-hint");
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent || "") ||
+    (navigator.platform === "MacIntel" && Number(navigator.maxTouchPoints) > 1);
+  const isStandalone = window.navigator.standalone === true ||
+    (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  if (installHint && isIOS && !isStandalone) {
+    installHint.style.display = "inline-flex";
+    installHint.onclick = () => showToast("Tap Share, then Add to Home Screen. Nuro Spikes opens full-screen from your Home Screen.");
+  }
+
   // Initialize camera scanner
   state.scanner = new SpikeCameraScanner($("#scanner-video"), $("#scanner-status"), (decoded) => {
     resolvePayloadAndOpen(decoded);
